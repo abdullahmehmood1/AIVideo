@@ -12,6 +12,7 @@ build/
 .env
 *.mp4
 raw/vo_segments/
+raw/vo_segments_46s/
 raw/vo_stitched.wav
 raw/bed_raw.wav
 raw/bed_norm.wav
