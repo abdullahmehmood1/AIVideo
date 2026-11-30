@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Step 3: Generate styled .ass captions (active-word #F59E0B highlight, MarginV=430)
-and burn via FFmpeg libass.
+Step 3: Generate bold 1-2 word centered .ass captions matching the reference style
+(Fontsize=74, thick black outline, MarginV=520 at Y~70%, active-word #F59E0B highlight).
 """
 
 import argparse
@@ -17,7 +17,7 @@ DATA_DIR = ROOT / "video-app" / "src" / "data"
 FONTS_DIR = ROOT / "video-app" / "public" / "fonts"
 
 ASS_HEADER = """[Script Info]
-Title: Bhopal 1984 Short (46s)
+Title: Bhopal 1984 Short (47s)
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -26,7 +26,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Montserrat ExtraBold,66,&H00FFFFFF,&H000B9EF5,&H00000000,&H99000000,1,0,0,0,100,100,1.5,0,1,2.5,3,2,80,150,430,1
+Style: Default,Montserrat ExtraBold,74,&H00FFFFFF,&H000B9EF5,&H00000000,&HAA000000,1,0,0,0,100,100,1.0,0,1,4.5,2,2,80,120,520,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -64,7 +64,8 @@ def build_chunks(words: list[dict[str, Any]]) -> list[list[dict[str, Any]]]:
         has_punct = any(raw_txt.endswith(p) for p in (".", ",", "!", "?", ";", ":", "—"))
         next_gap = (words[i + 1]["start"] - w["end"]) if i + 1 < len(words) else 1.0
 
-        if len(cur) >= 3 or (len(cur) >= 2 and (has_punct or next_gap > 0.20)) or next_gap > 0.30:
+        # Bold 1-2 words per chunk like the reference shorts
+        if len(cur) >= 2 or has_punct or next_gap > 0.22:
             chunks.append(cur)
             cur = []
 

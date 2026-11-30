@@ -1,173 +1,80 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { ThreeCanvas } from '@remotion/three';
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
+import { StudioLighting, CameraRig } from '../components/StudioLighting';
+import { createSignTexture, StickCharacter } from '../components/StickCharacter';
 import { mulberry32 } from '../utils/prng';
-import { getAct, getLocalWordFrame, smoothstep } from '../utils/sync';
+import { getAct, getLocalWordFrame, lerp, smoothstep } from '../utils/sync';
 
 export const Scene5Finale: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { width, height } = useVideoConfig();
   const act = getAct('scene5');
   const progress = frame / Math.max(1, act.durationInFrames);
 
   const execFrame = getLocalWordFrame('scene5', 'executives', 0.34);
   const hourFrame = getLocalWordFrame('scene5', 'one', 0.62);
 
-  // Background grid of dim white dots representing lives
-  const dots = useMemo(() => {
+  const deadSignTex = useMemo(() => createSignTexture('15,000+ DEAD', 'BHOPAL 1984', '#991B1B', '#F8FAFC'), []);
+  const mathSignTex = useMemo(() => createSignTexture('~1 HOUR', 'IN PRISON PER LIFE LOST', '#0F172A', '#DC2626'), []);
+
+  const candles = useMemo(() => {
     const rand = mulberry32(501);
-    const arr: Array<{ x: number; y: number; delay: number }> = [];
-    for (let i = 0; i < 220; i++) {
-      arr.push({ x: 8 + rand() * 84, y: 12 + rand() * 58, delay: rand() * 0.28 });
+    const out: Array<{ x: number; z: number; h: number }> = [];
+    for (let i = 0; i < 140; i++) {
+      out.push({ x: (rand() - 0.5) * 14, z: -1 - rand() * 14, h: 0.18 + rand() * 0.2 });
     }
-    return arr;
+    return out;
   }, []);
 
-  const countT = smoothstep(0.02, 0.30, progress);
-  const deadCount = Math.round(countT * 15000);
-
-  const splitSpring = spring({
-    frame: Math.max(0, frame - execFrame),
-    fps,
-    config: { damping: 14, stiffness: 180, mass: 0.8 },
-  });
-  const punchSpring = spring({
-    frame: Math.max(0, frame - hourFrame),
-    fps,
-    config: { damping: 14, stiffness: 180, mass: 0.8 },
-  });
-
-  // Sweeping 1-hour analog clock hand
-  const hourSweep = interpolate(punchSpring, [0, 1], [0, 30]); // 30 degrees = 1 hour on clock face
-  const minSweep = interpolate(punchSpring, [0, 1], [0, 360]);
-
+  const showMath = frame >= execFrame;
+  const hourT = smoothstep(hourFrame / act.durationInFrames, 0.92, progress);
   const fadeOut = smoothstep(0.93, 1.0, progress);
+  const camPos: [number, number, number] = [0, lerp(2.4, 2.8, progress), lerp(8.2, 7.2, progress)];
 
   return (
     <AbsoluteFill style={{ opacity: 1 - fadeOut }}>
-      {/* Dim white casualty dots */}
-      {dots.map((d, i) => (
-        <div
-          key={i}
-          style={{
-            position: 'absolute',
-            left: `${d.x}%`,
-            top: `${d.y}%`,
-            width: 5,
-            height: 5,
-            borderRadius: '50%',
-            backgroundColor: '#F8FAFC',
-            opacity: progress > d.delay ? (frame >= hourFrame ? 0.14 : 0.35) : 0,
-          }}
-        />
-      ))}
+      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 140 }} gl={{ preserveDrawingBuffer: true, antialias: true }}>
+        <color attach="background" args={['#0F172A']} />
+        <StudioLighting keyIntensity={2.8} rimColor="#F59E0B" rimIntensity={2.4} fogDensity={0.024} />
+        <CameraRig position={camPos} lookAt={[0, 1.3, -1]} />
 
-      {/* Phase 1: 15,000+ DEAD */}
-      {frame < execFrame ? (
-        <div style={{ position: 'absolute', top: '28%', left: '6%', right: '14%', textAlign: 'center' }}>
-          <div style={{ fontSize: 92, fontWeight: 800, color: '#F8FAFC', lineHeight: 1 }}>
-            {deadCount.toLocaleString()}+
-          </div>
-          <div
-            style={{
-              display: 'inline-block',
-              marginTop: 12,
-              padding: '6px 18px',
-              backgroundColor: '#DC2626',
-              fontSize: 26,
-              fontWeight: 800,
-              letterSpacing: 2.5,
-              color: '#F8FAFC',
-            }}
-          >
-            DEAD
-          </div>
-        </div>
-      ) : null}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -4]}>
+          <planeGeometry args={[28, 28]} />
+          <meshStandardMaterial color="#1E293B" roughness={0.9} />
+        </mesh>
 
-      {/* Phase 2: Split comparison card */}
-      {frame >= execFrame && frame < hourFrame ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: '25%',
-            left: '7%',
-            right: '14%',
-            display: 'flex',
-            gap: 16,
-            transform: `scale(${interpolate(splitSpring, [0, 1], [0.88, 1])})`,
-          }}
-        >
-          <div style={{ flex: 1, padding: '24px 14px', backgroundColor: 'rgba(30,41,59,0.85)', borderTop: '5px solid #DC2626', textAlign: 'center' }}>
-            <div style={{ fontSize: 46, fontWeight: 800, color: '#F8FAFC' }}>15,000+</div>
-            <div style={{ fontSize: 20, fontWeight: 800, color: '#94A3B8', marginTop: 6 }}>LIVES LOST</div>
-          </div>
-          <div style={{ flex: 1, padding: '24px 14px', backgroundColor: 'rgba(30,41,59,0.85)', borderTop: '5px solid #F59E0B', textAlign: 'center' }}>
-            <div style={{ fontSize: 46, fontWeight: 800, color: '#F59E0B' }}>2 YEARS</div>
-            <div style={{ fontSize: 20, fontWeight: 800, color: '#94A3B8', marginTop: 6 }}>PRISON</div>
-          </div>
-        </div>
-      ) : null}
+        {/* Glowing memorial markers */}
+        {candles.map((c, i) => (
+          <mesh key={i} position={[c.x, c.h / 2, c.z]}>
+            <cylinderGeometry args={[0.04, 0.05, c.h, 8]} />
+            <meshStandardMaterial color="#F8FAFC" emissive="#F59E0B" emissiveIntensity={0.85} />
+          </mesh>
+        ))}
 
-      {/* Phase 3: Analog 1-hour sweep + ~1 HOUR PER LIFE LOST */}
-      {frame >= hourFrame ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: '18%',
-            left: '6%',
-            right: '14%',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            transform: `scale(${interpolate(punchSpring, [0, 1], [0.85, 1])})`,
-          }}
-        >
-          <svg width="230" height="230" viewBox="0 0 230 230">
-            <circle cx="115" cy="115" r="104" fill="rgba(10,13,18,0.85)" stroke="#334155" strokeWidth="6" />
-            <path d="M 115 115 L 115 24 A 91 91 0 0 1 160.5 36.2 Z" fill="rgba(220, 38, 38, 0.32)" />
-            {/* Minute hand */}
-            <line
-              x1="115"
-              y1="115"
-              x2="115"
-              y2="34"
-              stroke="#94A3B8"
-              strokeWidth="4"
-              strokeLinecap="round"
-              transform={`rotate(${minSweep} 115 115)`}
-            />
-            {/* Hour hand */}
-            <line
-              x1="115"
-              y1="115"
-              x2="115"
-              y2="56"
-              stroke="#DC2626"
-              strokeWidth="7"
-              strokeLinecap="round"
-              transform={`rotate(${hourSweep} 115 115)`}
-            />
-            <circle cx="115" cy="115" r="7" fill="#F8FAFC" />
-          </svg>
+        {/* 3D Courthouse / Memorial Sign */}
+        <mesh position={[0, 2.35, -1.2]}>
+          <boxGeometry args={[3.2, 1.5, 0.14]} />
+          <meshStandardMaterial map={showMath ? mathSignTex : deadSignTex} roughness={0.4} />
+        </mesh>
 
-          <div style={{ marginTop: 18, fontSize: 82, fontWeight: 800, color: '#F8FAFC', lineHeight: 0.98, textAlign: 'center' }}>
-            ~1 HOUR
-          </div>
-          <div
-            style={{
-              marginTop: 10,
-              padding: '6px 18px',
-              backgroundColor: '#DC2626',
-              fontSize: 25,
-              fontWeight: 800,
-              letterSpacing: 2.5,
-              color: '#F8FAFC',
-            }}
-          >
-            PER LIFE LOST
-          </div>
-        </div>
-      ) : null}
+        {/* Analog 1-hour clock dial above sign */}
+        {frame >= hourFrame && (
+          <group position={[0, 3.65, -1.1]}>
+            <mesh rotation={[Math.PI / 2, 0, 0]}>
+              <cylinderGeometry args={[0.7, 0.7, 0.12, 32]} />
+              <meshStandardMaterial color="#334155" />
+            </mesh>
+            <mesh position={[0, 0, 0.08]} rotation={[0, 0, -hourT * Math.PI * 2]}>
+              <boxGeometry args={[0.06, 0.55, 0.02]} />
+              <meshStandardMaterial color="#DC2626" emissive="#DC2626" emissiveIntensity={0.9} />
+            </mesh>
+          </group>
+        )}
+
+        <StickCharacter position={[-1.4, 1.0, 0.6]} scale={0.95} role="resident" mood="sad" wavePhase={frame * 0.2} />
+        <StickCharacter position={[1.4, 1.0, 0.6]} scale={0.95} role="exec" mood="worried" wavePhase={frame * 0.2} />
+      </ThreeCanvas>
     </AbsoluteFill>
   );
 };

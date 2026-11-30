@@ -11,6 +11,7 @@ dist/
 build/
 .env
 *.mp4
+references/
 raw/vo_segments/
 raw/vo_segments_46s/
 raw/vo_stitched.wav

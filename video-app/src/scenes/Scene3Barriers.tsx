@@ -1,18 +1,29 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import { getAct, getLocalWordFrame } from '../utils/sync';
+import { ThreeCanvas } from '@remotion/three';
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
+import { StudioLighting, CameraRig } from '../components/StudioLighting';
+import { createSignTexture, StickCharacter } from '../components/StickCharacter';
+import { createConcreteTexture } from '../utils/textures';
+import { generateParticleSeeds } from '../utils/prng';
+import { getAct, getLocalWordFrame, lerp } from '../utils/sync';
 
 const BARRIERS = [
-  { num: '01', name: 'COOLER', status: 'OFF — COST CUT', word: 'cooler', fallback: 0.20 },
-  { num: '02', name: 'DUMP TANK', status: 'ALREADY FULL', word: 'dump', fallback: 0.38 },
-  { num: '03', name: 'SCRUBBER', status: 'OFFLINE', word: 'scrubber', fallback: 0.54 },
-  { num: '04', name: 'FLARE TOWER', status: 'PIPE MISSING', word: 'flare', fallback: 0.68 },
-  { num: '05', name: 'WATER SPRAYS', status: 'OUT OF REACH', word: 'water', fallback: 0.84 },
+  { num: '01', name: 'COOLER', status: 'OFF — COST CUT', word: 'cooler', fallback: 0.20, x: -12 },
+  { num: '02', name: 'DUMP TANK', status: 'ALREADY FULL', word: 'dump', fallback: 0.38, x: -6 },
+  { num: '03', name: 'SCRUBBER', status: 'OFFLINE', word: 'scrubber', fallback: 0.54, x: 0 },
+  { num: '04', name: 'FLARE TOWER', status: 'PIPE MISSING', word: 'flare', fallback: 0.68, x: 6 },
+  { num: '05', name: 'WATER SPRAYS', status: '10M vs 30M GAS', word: 'water', fallback: 0.84, x: 12 },
 ];
 
 export const Scene3Barriers: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { width, height } = useVideoConfig();
+  const act = getAct('scene3');
+  const progress = frame / Math.max(1, act.durationInFrames);
+
+  const concreteTex = useMemo(() => createConcreteTexture(), []);
+  const spraySeeds = useMemo(() => generateParticleSeeds(24, 301), []);
+  const gasSeeds = useMemo(() => generateParticleSeeds(28, 302), []);
 
   const triggerFrames = useMemo(() => {
     let cursor = 0;
@@ -24,138 +35,124 @@ export const Scene3Barriers: React.FC = () => {
   }, []);
 
   const activeIdx = Math.max(0, triggerFrames.reduce((acc, f, i) => (frame >= f ? i : acc), -1));
-  const anyTriggered = frame >= triggerFrames[0];
-  const activeBarrier = BARRIERS[activeIdx];
-  const beatSpring = spring({
-    frame: Math.max(0, frame - triggerFrames[activeIdx]),
-    fps,
-    config: { damping: 14, stiffness: 180, mass: 0.8 },
-  });
+  const targetX = BARRIERS[activeIdx].x;
+  const prevX = activeIdx > 0 ? BARRIERS[activeIdx - 1].x : targetX;
+  const dt = Math.min(1, Math.max(0, (frame - triggerFrames[activeIdx]) / 6));
+  const camX = lerp(prevX, targetX, dt);
 
-  const failedCount = triggerFrames.filter((f) => frame >= f).length;
+  const signTexs = useMemo(
+    () => BARRIERS.map((b) => createSignTexture(`${b.num}. ${b.name}`, b.status, '#991B1B', '#FACC15')),
+    []
+  );
 
   return (
-    <AbsoluteFill style={{ padding: '12% 14% 28% 7%', display: 'flex', flexDirection: 'column', gap: 18 }}>
-      {/* Header */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid rgba(148,163,184,0.35)', paddingBottom: 10 }}>
-        <span style={{ fontSize: 28, fontWeight: 800, letterSpacing: 2, color: '#F8FAFC' }}>
-          SAFETY BARRIERS
-        </span>
-        <span style={{ padding: '4px 12px', backgroundColor: '#DC2626', color: '#F8FAFC', fontSize: 22, fontWeight: 800 }}>
-          {5 - failedCount}/5 ONLINE
-        </span>
-      </div>
+    <AbsoluteFill>
+      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 140 }} gl={{ preserveDrawingBuffer: true, antialias: true }}>
+        <color attach="background" args={['#111827']} />
+        <StudioLighting keyIntensity={3.3} rimColor="#F59E0B" rimIntensity={2.6} fogDensity={0.015} />
+        <CameraRig position={[camX, 2.3, 8.8]} lookAt={[camX, 1.4, 0]} />
 
-      {/* Upper Animated Schematic Box */}
-      <div
-        style={{
-          height: 290,
-          backgroundColor: 'rgba(30, 41, 59, 0.55)',
-          border: '2px solid rgba(148, 163, 184, 0.35)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          padding: '18px 26px',
-          transform: `scale(${anyTriggered ? interpolate(beatSpring, [0, 1], [0.94, 1]) : 1})`,
-        }}
-      >
-        <svg width="240" height="220" viewBox="0 0 240 220">
-          {activeIdx === 0 && (
-            <g>
-              <path d="M 40 60 L 200 60 M 40 110 L 200 110 M 40 160 L 200 160" stroke="#38BDF8" strokeWidth="10" strokeLinecap="round" opacity="0.35" />
-              <line x1="45" y1="35" x2="195" y2="185" stroke="#DC2626" strokeWidth="12" />
-            </g>
-          )}
-          {activeIdx === 1 && (
-            <g>
-              <rect x="45" y="40" width="150" height="145" rx="14" fill="none" stroke="#94A3B8" strokeWidth="6" />
-              <rect x="51" y="65" width="138" height="114" rx="8" fill="#F59E0B" opacity="0.85" />
-            </g>
-          )}
-          {activeIdx === 2 && (
-            <g>
-              <rect x="90" y="35" width="60" height="150" fill="#1E293B" stroke="#94A3B8" strokeWidth="5" />
-              <path d="M 20 155 Q 60 155 60 110 L 60 55 Q 60 25 110 25 L 210 25" fill="none" stroke="#F59E0B" strokeWidth="10" strokeDasharray="16 8" />
-            </g>
-          )}
-          {activeIdx === 3 && (
-            <g>
-              <rect x="102" y="130" width="36" height="65" fill="#475569" />
-              <rect x="102" y="30" width="36" height="55" fill="#475569" />
-              <rect x="94" y="88" width="52" height="38" fill="none" stroke="#DC2626" strokeWidth="5" strokeDasharray="8 6" />
-            </g>
-          )}
-          {activeIdx === 4 && (
-            <g>
-              {/* 10M cyan spray vs 30M toxic plume bar chart */}
-              <rect x="45" y="135" width="55" height="65" fill="#38BDF8" />
-              <text x="72" y="122" textAnchor="middle" fill="#38BDF8" fontSize="22" fontWeight="800">10M</text>
-              <rect x="135" y="25" width="55" height="175" fill="#DC2626" />
-              <text x="162" y="18" textAnchor="middle" fill="#F59E0B" fontSize="22" fontWeight="800">30M</text>
-            </g>
-          )}
-        </svg>
+        {/* Continuous factory floor */}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]}>
+          <planeGeometry args={[48, 18]} />
+          <meshStandardMaterial map={concreteTex} roughness={0.9} />
+        </mesh>
 
-        <div style={{ flex: 1, paddingLeft: 24 }}>
-          <div style={{ fontSize: 22, color: '#94A3B8', fontWeight: 800, letterSpacing: 2 }}>
-            BARRIER {activeBarrier.num}
-          </div>
-          <div style={{ fontSize: 40, color: '#F8FAFC', fontWeight: 800, lineHeight: 1.1, marginTop: 4 }}>
-            {activeBarrier.name}
-          </div>
-          <div
-            style={{
-              display: 'inline-block',
-              marginTop: 12,
-              padding: '6px 14px',
-              backgroundColor: '#DC2626',
-              color: '#F8FAFC',
-              fontSize: 24,
-              fontWeight: 800,
-              letterSpacing: 1.5,
-            }}
-          >
-            FAILED: {activeBarrier.status}
-          </div>
-        </div>
-      </div>
+        {/* Station 1: Chiller Unit + Smug Exec */}
+        <group position={[-12, 0, 0]}>
+          <mesh position={[0, 0.9, -0.5]}>
+            <boxGeometry args={[2.0, 1.8, 1.4]} />
+            <meshStandardMaterial color="#334155" metalness={0.5} roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 2.7, -0.2]}>
+            <boxGeometry args={[2.6, 1.15, 0.12]} />
+            <meshStandardMaterial map={signTexs[0]} roughness={0.4} />
+          </mesh>
+          <StickCharacter position={[-1.4, 1.05, 1.0]} scale={0.95} role="exec" mood="smug" wavePhase={frame * 0.4} />
+        </group>
 
-      {/* 5-Row Tactical Status Board */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        {BARRIERS.map((b, idx) => {
-          const failed = frame >= triggerFrames[idx];
-          const isCurrent = idx === activeIdx && anyTriggered;
-          return (
-            <div
-              key={b.num}
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                padding: '12px 16px',
-                backgroundColor: isCurrent ? 'rgba(220, 38, 38, 0.25)' : 'rgba(30, 41, 59, 0.5)',
-                borderLeft: `5px solid ${failed ? '#DC2626' : '#475569'}`,
-              }}
-            >
-              <span style={{ fontSize: 23, fontWeight: 800, color: '#F8FAFC' }}>
-                {b.num} &nbsp; {b.name}
-              </span>
-              <span
-                style={{
-                  padding: '4px 10px',
-                  backgroundColor: failed ? '#DC2626' : '#334155',
-                  color: '#F8FAFC',
-                  fontSize: 17,
-                  fontWeight: 800,
-                  letterSpacing: 1.2,
-                }}
-              >
-                {failed ? b.status : 'STANDBY'}
-              </span>
-            </div>
-          );
-        })}
-      </div>
+        {/* Station 2: Dump Tank + Worried Worker */}
+        <group position={[-6, 0, 0]}>
+          <mesh position={[0, 1.0, -0.5]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.9, 0.9, 2.4, 24]} />
+            <meshStandardMaterial color="#475569" metalness={0.5} roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 0.9, 0.1]}>
+            <boxGeometry args={[2.1, 0.9, 1.1]} />
+            <meshStandardMaterial color="#F59E0B" emissive="#B45309" emissiveIntensity={0.6} />
+          </mesh>
+          <mesh position={[0, 2.7, -0.2]}>
+            <boxGeometry args={[2.6, 1.15, 0.12]} />
+            <meshStandardMaterial map={signTexs[1]} roughness={0.4} />
+          </mesh>
+          <StickCharacter position={[1.4, 1.05, 1.0]} scale={0.95} role="worker" mood="worried" wavePhase={frame * 0.5} />
+        </group>
+
+        {/* Station 3: Gas Scrubber */}
+        <group position={[0, 0, 0]}>
+          <mesh position={[0, 1.5, -0.6]}>
+            <cylinderGeometry args={[0.65, 0.75, 3.0, 24]} />
+            <meshStandardMaterial color="#334155" metalness={0.5} roughness={0.4} />
+          </mesh>
+          <mesh position={[0.95, 1.5, -0.6]}>
+            <cylinderGeometry args={[0.15, 0.15, 2.6, 12]} />
+            <meshStandardMaterial color="#F59E0B" emissive="#DC2626" emissiveIntensity={0.8} />
+          </mesh>
+          <mesh position={[0, 3.4, -0.2]}>
+            <boxGeometry args={[2.6, 1.15, 0.12]} />
+            <meshStandardMaterial map={signTexs[2]} roughness={0.4} />
+          </mesh>
+          <StickCharacter position={[-1.4, 1.05, 1.0]} scale={0.95} role="worker" mood="panicked" wavePhase={frame * 0.6} />
+        </group>
+
+        {/* Station 4: Flare Tower (Missing Pipe Gap) */}
+        <group position={[6, 0, 0]}>
+          <mesh position={[0, 0.7, -0.5]}>
+            <cylinderGeometry args={[0.25, 0.35, 1.4, 16]} />
+            <meshStandardMaterial color="#475569" metalness={0.55} roughness={0.35} />
+          </mesh>
+          <mesh position={[0, 2.5, -0.5]}>
+            <cylinderGeometry args={[0.2, 0.25, 1.1, 16]} />
+            <meshStandardMaterial color="#475569" metalness={0.55} roughness={0.35} />
+          </mesh>
+          <mesh position={[0, 3.5, -0.2]}>
+            <boxGeometry args={[2.6, 1.15, 0.12]} />
+            <meshStandardMaterial map={signTexs[3]} roughness={0.4} />
+          </mesh>
+          <StickCharacter position={[1.3, 1.05, 1.0]} scale={0.95} role="worker" mood="panicked" wavePhase={frame * 0.6} />
+        </group>
+
+        {/* Station 5: Water Sprays (10M vs 30M Gas) */}
+        <group position={[12, 0, 0]}>
+          <mesh position={[0.6, 1.8, -0.8]}>
+            <cylinderGeometry args={[0.28, 0.34, 3.6, 16]} />
+            <meshStandardMaterial color="#334155" metalness={0.5} roughness={0.4} />
+          </mesh>
+          {spraySeeds.map((p, i) => {
+            const c = (progress * 6.0 * p.speed + p.phase) % 1;
+            return (
+              <mesh key={`s-${i}`} position={[-0.7 + p.x * 0.5, 0.3 + Math.sin(c * Math.PI) * 1.1, p.z * 0.4]}>
+                <sphereGeometry args={[0.07, 8, 8]} />
+                <meshStandardMaterial color="#38BDF8" emissive="#38BDF8" emissiveIntensity={1.1} />
+              </mesh>
+            );
+          })}
+          {gasSeeds.map((p, i) => {
+            const c = (progress * 4.5 * p.speed + p.phase) % 1;
+            return (
+              <mesh key={`g-${i}`} position={[0.6 + p.x * 0.7, 2.2 + c * 2.4, p.z * 0.5]}>
+                <sphereGeometry args={[0.14, 8, 8]} />
+                <meshStandardMaterial color="#F59E0B" emissive="#DC2626" emissiveIntensity={0.8} transparent opacity={0.75 * (1 - c)} />
+              </mesh>
+            );
+          })}
+          <mesh position={[0, 3.5, -0.2]}>
+            <boxGeometry args={[2.7, 1.15, 0.12]} />
+            <meshStandardMaterial map={signTexs[4]} roughness={0.4} />
+          </mesh>
+          <StickCharacter position={[-1.4, 1.05, 1.0]} scale={0.95} role="worker" mood="panicked" wavePhase={frame * 0.8} />
+        </group>
+      </ThreeCanvas>
     </AbsoluteFill>
   );
 };
