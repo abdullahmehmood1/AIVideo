@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDuration": 189.2238,
+  "totalFrames": 5677,
+  "acts": [
+    {
+      "id": "act1",
+      "actNumber": 1,
+      "name": "The Warning",
+      "startTime": 0.0,
+      "endTime": 12.0667,
+      "duration": 12.0667,
+      "startFrame": 0,
+      "endFrame": 362,
+      "durationInFrames": 362,
+      "text": "Months before half a million people were poisoned in their sleep, a local journalist printed a warning that nobody wanted to read: Bhopal was sitting on a volcano. Nobody listened."
+    },
+    {
+      "id": "act2",
+      "actNumber": 2,
+      "name": "Tank E-610 Cutaway",
+      "startTime": 12.0667,
+      "endTime": 37.9667,
+      "duration": 25.9,
+      "startFrame": 362,
+      "endFrame": 1139,
+      "durationInFrames": 777,
+      "text": "On the night of December 2nd, 1984, inside the Union Carbide pesticide plant in central India, underground steel tank E-610 held forty-two tons of methyl isocyanate\u2014a chemical so volatile it had to be kept ice cold, sealed away from even a drop of water. Safety rules capped that tank at sixty percent full. That night, it was packed past seventy-five."
+    },
+    {
+      "id": "act3",
+      "actNumber": 3,
+      "name": "Water Ingress & Runaway Reaction",
+      "startTime": 37.9667,
+      "endTime": 58.1333,
+      "duration": 20.1667,
+      "startFrame": 1139,
+      "endFrame": 1744,
+      "durationInFrames": 605,
+      "text": "Sometime after nine PM, water got inside. Investigators traced it to workers flushing clogged pipes without a steel isolation plate; the company later claimed sabotage by a disgruntled employee. Either way, the moment water touched the chemical, a runaway reaction ignited."
+    },
+    {
+      "id": "act4",
+      "actNumber": 4,
+      "name": "The Ticking Clock & Fracture",
+      "startTime": 58.1333,
+      "endTime": 79.6667,
+      "duration": 21.5333,
+      "startFrame": 1744,
+      "endFrame": 2390,
+      "durationInFrames": 646,
+      "text": "At eleven PM, a control-room operator watched the pressure gauge climb from two PSI to ten\u2014and shrugged it off. Faulty gauges were normal here. Ninety minutes later, the needle slammed past fifty-five. Outside, the steel shell expanded so violently it cracked the concrete slab buried above it."
+    },
+    {
+      "id": "act5",
+      "actNumber": 5,
+      "name": "The 5 Dead Locks",
+      "startTime": 79.6667,
+      "endTime": 120.6333,
+      "duration": 40.9667,
+      "startFrame": 2390,
+      "endFrame": 3619,
+      "durationInFrames": 1229,
+      "text": "Five separate safety systems existed to stop what came next. Every single one failed. First: the refrigeration unit meant to cool the tank\u2014drained of coolant and shut off months earlier to save money. Second: an emergency dump tank meant to stay empty\u2014already partially full. Third: the gas scrubber designed to neutralize toxic vapor\u2014offline for weeks. Fourth: the flare tower built to burn escaping gas\u2014missing a corroded pipe, completely dead. Fifth: water curtains sprayed by frantic workers\u2014they topped out at ten meters. The poison was pouring out at thirty."
+    },
+    {
+      "id": "act6",
+      "actNumber": 6,
+      "name": "Silent Cloud & Muted Siren",
+      "startTime": 120.6333,
+      "endTime": 138.3,
+      "duration": 17.6667,
+      "startFrame": 3619,
+      "endFrame": 4149,
+      "durationInFrames": 530,
+      "text": "Just after midnight, the relief valve blew open. A dense, heavier-than-air cloud rolled silently over the shantytowns pressed against the factory walls. The plant's external warning siren was shut off after just minutes so it wouldn't alarm the neighborhood."
+    },
+    {
+      "id": "act7",
+      "actNumber": 7,
+      "name": "The Human Cost",
+      "startTime": 138.3,
+      "endTime": 163.6333,
+      "duration": 25.3333,
+      "startFrame": 4149,
+      "endFrame": 4909,
+      "durationInFrames": 760,
+      "text": "Families woke up coughing blood, blinded as the gas burned the moisture in their eyes and lungs. Thousands flooded hospitals where doctors weren't even told what chemical they were fighting. By sunrise, thousands lay dead in the streets. Official counts started near four thousand; long-term tallies climbed past fifteen thousand, with over five hundred thousand exposed."
+    },
+    {
+      "id": "act8",
+      "actNumber": 8,
+      "name": "Settlement & Outro",
+      "startTime": 163.6333,
+      "endTime": 189.2333,
+      "duration": 25.6,
+      "startFrame": 4909,
+      "endFrame": 5677,
+      "durationInFrames": 768,
+      "text": "Five years later, Union Carbide settled for four hundred seventy million dollars. Twenty-six years later, seven former executives received two-year sentences\u2014roughly one hour behind bars for every life lost. Four decades on, the rusted factory still stands in Bhopal\u2014proof that the deadliest disasters don't happen in a second. They are built, one cut corner at a time."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+[Script Info]
+Title: Bhopal 1984 Documentary Short
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat ExtraBold,64,&H00F5F5F5,&H000000FF,&H00000000,&H99000000,1,0,0,0,100,100,1.5,0,1,2.5,3,2,80,150,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,Default,,0,0,0,,MONTHS BEFORE HALF
+Dialogue: 0,0:00:01.00,0:00:01.84,Default,,0,0,0,,A MILLION PEOPLE
+Dialogue: 0,0:00:01.84,0:00:02.60,Default,,0,0,0,,WERE POISONED IN
+Dialogue: 0,0:00:02.60,0:00:03.08,Default,,0,0,0,,THEIR SLEEP,
+Dialogue: 0,0:00:03.62,0:00:04.54,Default,,0,0,0,,A LOCAL JOURNALIST
+Dialogue: 0,0:00:04.54,0:00:05.48,Default,,0,0,0,,PRINTED A WARNING
+Dialogue: 0,0:00:05.48,0:00:06.60,Default,,0,0,0,,THAT NOBODY WANTED
+Dialogue: 0,0:00:06.60,0:00:07.12,Default,,0,0,0,,TO READ.
+Dialogue: 0,0:00:07.62,0:00:08.46,Default,,0,0,0,,BO PAUL WAS
+Dialogue: 0,0:00:08.46,0:00:09.32,Default,,0,0,0,,SITTING ON A
+Dialogue: 0,0:00:09.32,0:00:09.90,Default,,0,0,0,,VOLCANO.
+Dialogue: 0,0:00:10.60,0:00:11.26,Default,,0,0,0,,NOBODY LISTENED.
+Dialogue: 0,0:00:12.08,0:00:12.50,Default,,0,0,0,,ON THE NIGHT
+Dialogue: 0,0:00:12.50,0:00:13.48,Default,,0,0,0,,OF DECEMBER 2,
+Dialogue: 0,0:00:14.08,0:00:14.90,Default,,0,0,0,,1984,
+Dialogue: 0,0:00:15.26,0:00:16.56,Default,,0,0,0,,INSIDE THE UNION
+Dialogue: 0,0:00:16.56,0:00:18.12,Default,,0,0,0,,CARBIDE PESTICIDE PLANT
+Dialogue: 0,0:00:18.12,0:00:19.12,Default,,0,0,0,,IN CENTRAL INDIA,
+Dialogue: 0,0:00:19.74,0:00:20.90,Default,,0,0,0,,UNDERGROUND STEEL TANK,
+Dialogue: 0,0:00:21.24,0:00:22.78,Default,,0,0,0,,E610 HELD 42
+Dialogue: 0,0:00:22.78,0:00:24.54,Default,,0,0,0,,TONS OF METHYLISOCYANATE,
+Dialogue: 0,0:00:25.00,0:00:25.80,Default,,0,0,0,,A CHEMICAL SO
+Dialogue: 0,0:00:25.80,0:00:27.00,Default,,0,0,0,,VOLATILE IT HAD
+Dialogue: 0,0:00:27.00,0:00:27.44,Default,,0,0,0,,TO BE KEPT
+Dialogue: 0,0:00:27.44,0:00:28.24,Default,,0,0,0,,ICE COLD,
+Dialogue: 0,0:00:28.24,0:00:29.50,Default,,0,0,0,,SEALED AWAY FROM
+Dialogue: 0,0:00:29.50,0:00:30.20,Default,,0,0,0,,EVEN A DROP
+Dialogue: 0,0:00:30.20,0:00:30.70,Default,,0,0,0,,OF WATER.
+Dialogue: 0,0:00:31.34,0:00:32.40,Default,,0,0,0,,SAFETY RULES CAPPED
+Dialogue: 0,0:00:32.40,0:00:33.20,Default,,0,0,0,,THAT TANK AT
+Dialogue: 0,0:00:33.20,0:00:34.34,Default,,0,0,0,,60 PERCENT FULL.
+Dialogue: 0,0:00:34.86,0:00:35.28,Default,,0,0,0,,THAT NIGHT,
+Dialogue: 0,0:00:35.56,0:00:36.08,Default,,0,0,0,,IT WAS PACKED
+Dialogue: 0,0:00:36.08,0:00:36.94,Default,,0,0,0,,PAST 75.
+Dialogue: 0,0:00:37.90,0:00:38.80,Default,,0,0,0,,SOMETIME AFTER 9
+Dialogue: 0,0:00:38.80,0:00:39.86,Default,,0,0,0,,P .M.,
+Dialogue: 0,0:00:39.86,0:00:40.72,Default,,0,0,0,,WATER GOT INSIDE.
+Dialogue: 0,0:00:41.34,0:00:42.66,Default,,0,0,0,,INVESTIGATORS TRACED IT
+Dialogue: 0,0:00:42.66,0:00:44.00,Default,,0,0,0,,TO WORKERS FLUSHING
+Dialogue: 0,0:00:44.00,0:00:45.62,Default,,0,0,0,,CLOGGED PIPES WITHOUT
+Dialogue: 0,0:00:45.62,0:00:46.54,Default,,0,0,0,,A STEEL ISOLATION
+Dialogue: 0,0:00:46.54,0:00:47.04,Default,,0,0,0,,PLATE.
+Dialogue: 0,0:00:47.58,0:00:48.30,Default,,0,0,0,,THE COMPANY LATER
+Dialogue: 0,0:00:48.30,0:00:49.72,Default,,0,0,0,,CLAIMED SABOTAGE BY
+Dialogue: 0,0:00:49.72,0:00:50.86,Default,,0,0,0,,A DISGRUNTLED EMPLOYEE.
+Dialogue: 0,0:00:51.38,0:00:51.96,Default,,0,0,0,,EITHER WAY,
+Dialogue: 0,0:00:52.32,0:00:53.66,Default,,0,0,0,,THE MOMENT WATER
+Dialogue: 0,0:00:53.66,0:00:55.04,Default,,0,0,0,,TOUCHED THE CHEMICAL,
+Dialogue: 0,0:00:55.44,0:00:56.82,Default,,0,0,0,,A RUNAWAY REACTION
+Dialogue: 0,0:00:56.82,0:00:57.34,Default,,0,0,0,,IGNITED.
+Dialogue: 0,0:00:57.88,0:00:58.80,Default,,0,0,0,,AT 11 P
+Dialogue: 0,0:00:58.80,0:01:00.08,Default,,0,0,0,,.M., A CONTROL
+Dialogue: 0,0:01:00.08,0:01:01.18,Default,,0,0,0,,ROOM OPERATOR WATCHED
+Dialogue: 0,0:01:01.18,0:01:01.94,Default,,0,0,0,,THE PRESSURE GAUGE
+Dialogue: 0,0:01:01.94,0:01:02.90,Default,,0,0,0,,CLIMB FROM 2
+Dialogue: 0,0:01:02.90,0:01:03.34,Default,,0,0,0,,P S
+Dialogue: 0,0:01:03.60,0:01:04.06,Default,,0,0,0,,I TO 10
+Dialogue: 0,0:01:04.06,0:01:05.10,Default,,0,0,0,,AND SHRUGGED IT
+Dialogue: 0,0:01:05.10,0:01:05.44,Default,,0,0,0,,OFF.
+Dialogue: 0,0:01:06.00,0:01:06.98,Default,,0,0,0,,FAULTY GAUGES WERE
+Dialogue: 0,0:01:06.98,0:01:07.64,Default,,0,0,0,,NORMAL HERE.
+Dialogue: 0,0:01:08.20,0:01:09.00,Default,,0,0,0,,90 MINUTES LATER,
+Dialogue: 0,0:01:09.42,0:01:10.24,Default,,0,0,0,,THE NEEDLE SLAMMED
+Dialogue: 0,0:01:10.24,0:01:11.44,Default,,0,0,0,,PAST 55.
+Dialogue: 0,0:01:12.24,0:01:12.64,Default,,0,0,0,,OUTSIDE,
+Dialogue: 0,0:01:13.24,0:01:13.84,Default,,0,0,0,,THE STEEL SHELL
+Dialogue: 0,0:01:13.84,0:01:15.70,Default,,0,0,0,,EXPANDED SO VIOLENTLY,
+Dialogue: 0,0:01:16.24,0:01:16.94,Default,,0,0,0,,IT CRACKED THE
+Dialogue: 0,0:01:16.94,0:01:18.48,Default,,0,0,0,,CONCRETE SLAB BURIED
+Dialogue: 0,0:01:18.48,0:01:19.00,Default,,0,0,0,,ABOVE IT.
+Dialogue: 0,0:01:19.64,0:01:20.76,Default,,0,0,0,,FIVE SEPARATE SAFETY
+Dialogue: 0,0:01:20.76,0:01:22.36,Default,,0,0,0,,SYSTEMS EXISTED TO
+Dialogue: 0,0:01:22.36,0:01:23.34,Default,,0,0,0,,STOP WHAT CAME
+Dialogue: 0,0:01:23.34,0:01:23.74,Default,,0,0,0,,NEXT.
+Dialogue: 0,0:01:24.40,0:01:25.12,Default,,0,0,0,,EVERY SINGLE ONE
+Dialogue: 0,0:01:25.12,0:01:25.52,Default,,0,0,0,,FAILED.
+Dialogue: 0,0:01:26.06,0:01:26.40,Default,,0,0,0,,FIRST,
+Dialogue: 0,0:01:27.00,0:01:28.14,Default,,0,0,0,,THE REFRIGERATION UNIT
+Dialogue: 0,0:01:28.14,0:01:28.92,Default,,0,0,0,,MEANT TO COOL
+Dialogue: 0,0:01:28.92,0:01:29.44,Default,,0,0,0,,THE TANK,
+Dialogue: 0,0:01:29.90,0:01:30.80,Default,,0,0,0,,DRAINED OF COOLANT
+Dialogue: 0,0:01:30.80,0:01:31.44,Default,,0,0,0,,AND A SHUT
+Dialogue: 0,0:01:31.44,0:01:32.46,Default,,0,0,0,,OFF MONTHS EARLIER
+Dialogue: 0,0:01:32.46,0:01:33.26,Default,,0,0,0,,TO SAVE MONEY.
+Dialogue: 0,0:01:33.78,0:01:34.14,Default,,0,0,0,,SECOND,
+Dialogue: 0,0:01:34.76,0:01:35.66,Default,,0,0,0,,AN EMERGENCY DUMP
+Dialogue: 0,0:01:35.66,0:01:36.50,Default,,0,0,0,,TANK MEANT TO
+Dialogue: 0,0:01:36.50,0:01:37.14,Default,,0,0,0,,STAY EMPTY,
+Dialogue: 0,0:01:37.60,0:01:38.68,Default,,0,0,0,,ALREADY PARTIALLY FULL.
+Dialogue: 0,0:01:39.28,0:01:39.50,Default,,0,0,0,,THIRD,
+Dialogue: 0,0:01:40.12,0:01:40.86,Default,,0,0,0,,THE GAS SCRUBBER
+Dialogue: 0,0:01:40.86,0:01:42.38,Default,,0,0,0,,DESIGNED TO NEUTRALIZE
+Dialogue: 0,0:01:42.38,0:01:43.20,Default,,0,0,0,,TOXIC VAPOR,
+Dialogue: 0,0:01:43.80,0:01:44.66,Default,,0,0,0,,OFFLINE FOR WEEKS.
+Dialogue: 0,0:01:45.42,0:01:45.78,Default,,0,0,0,,FOURTH,
+Dialogue: 0,0:01:46.22,0:01:46.82,Default,,0,0,0,,THE FLARE TOWER
+Dialogue: 0,0:01:46.82,0:01:47.88,Default,,0,0,0,,BUILT TO BURN
+Dialogue: 0,0:01:47.88,0:01:49.06,Default,,0,0,0,,ESCAPING GAS.
+Dialogue: 0,0:01:49.94,0:01:50.66,Default,,0,0,0,,MISSING A CORRODED
+Dialogue: 0,0:01:50.66,0:01:52.12,Default,,0,0,0,,PIPE COMPLETELY DEAD.
+Dialogue: 0,0:01:52.65,0:01:53.00,Default,,0,0,0,,FIFTH,
+Dialogue: 0,0:01:53.48,0:01:54.56,Default,,0,0,0,,WATER CURTAIN SPRAYED
+Dialogue: 0,0:01:54.56,0:01:55.64,Default,,0,0,0,,BY FRANTIC WORKERS.
+Dialogue: 0,0:01:56.18,0:01:56.84,Default,,0,0,0,,THEY TOPPED OUT
+Dialogue: 0,0:01:56.84,0:01:57.54,Default,,0,0,0,,AT 10 METERS.
+Dialogue: 0,0:01:58.30,0:01:58.92,Default,,0,0,0,,THE POISON WAS
+Dialogue: 0,0:01:58.92,0:01:59.46,Default,,0,0,0,,POURING OUT OF
+Dialogue: 0,0:01:59.46,0:01:59.80,Default,,0,0,0,,30.
+Dialogue: 0,0:02:00.50,0:02:01.40,Default,,0,0,0,,JUST AFTER MIDNIGHT,
+Dialogue: 0,0:02:01.84,0:02:02.88,Default,,0,0,0,,THE RELIEF VALVE
+Dialogue: 0,0:02:02.88,0:02:03.76,Default,,0,0,0,,BLEW OPEN.
+Dialogue: 0,0:02:04.28,0:02:04.60,Default,,0,0,0,,A DENSE,
+Dialogue: 0,0:02:05.16,0:02:05.84,Default,,0,0,0,,HEAVIER THAN AIR
+Dialogue: 0,0:02:05.84,0:02:07.52,Default,,0,0,0,,CLOUD ROLLED SILENTLY
+Dialogue: 0,0:02:07.52,0:02:08.64,Default,,0,0,0,,OVER THE SHANNY
+Dialogue: 0,0:02:08.64,0:02:10.32,Default,,0,0,0,,TOWNS PRESSED AGAINST
+Dialogue: 0,0:02:10.32,0:02:11.36,Default,,0,0,0,,THE FACTORY WALLS.
+Dialogue: 0,0:02:11.86,0:02:12.96,Default,,0,0,0,,THE PLANT'S EXTERNAL
+Dialogue: 0,0:02:12.96,0:02:13.88,Default,,0,0,0,,WARNING SIREN WAS
+Dialogue: 0,0:02:13.88,0:02:15.02,Default,,0,0,0,,SHUT OFF AFTER
+Dialogue: 0,0:02:15.02,0:02:15.62,Default,,0,0,0,,JUST MINUTES,
+Dialogue: 0,0:02:16.00,0:02:16.60,Default,,0,0,0,,SO IT WOULDN'T
+Dialogue: 0,0:02:16.60,0:02:17.50,Default,,0,0,0,,ALARM A NEIGHBORHOOD.
+Dialogue: 0,0:02:18.22,0:02:19.22,Default,,0,0,0,,FAMILIES WOKE UP
+Dialogue: 0,0:02:19.22,0:02:20.32,Default,,0,0,0,,COUGHING BLOOD,
+Dialogue: 0,0:02:20.82,0:02:21.44,Default,,0,0,0,,BLINDED AS THE
+Dialogue: 0,0:02:21.44,0:02:22.46,Default,,0,0,0,,GAS BURNED THE
+Dialogue: 0,0:02:22.46,0:02:23.26,Default,,0,0,0,,MOISTURE IN THEIR
+Dialogue: 0,0:02:23.26,0:02:24.20,Default,,0,0,0,,EYES AND LUNGS.
+Dialogue: 0,0:02:24.96,0:02:26.76,Default,,0,0,0,,THOUSANDS FLOODED HOSPITALS
+Dialogue: 0,0:02:26.76,0:02:28.20,Default,,0,0,0,,WHERE DOCTORS WEREN'T
+Dialogue: 0,0:02:28.20,0:02:29.04,Default,,0,0,0,,EVEN TOLD WHAT
+Dialogue: 0,0:02:29.04,0:02:29.76,Default,,0,0,0,,CHEMICAL THEY WERE
+Dialogue: 0,0:02:29.76,0:02:30.12,Default,,0,0,0,,FIGHTING.
+Dialogue: 0,0:02:30.72,0:02:31.36,Default,,0,0,0,,BY SUNRISE,
+Dialogue: 0,0:02:31.96,0:02:33.14,Default,,0,0,0,,THOUSANDS LAID DEAD
+Dialogue: 0,0:02:33.14,0:02:33.80,Default,,0,0,0,,IN THE STREETS.
+Dialogue: 0,0:02:34.48,0:02:35.56,Default,,0,0,0,,OFFICIAL COUNTS STARTED
+Dialogue: 0,0:02:35.56,0:02:37.04,Default,,0,0,0,,NEAR 4 ,000.
+Dialogue: 0,0:02:37.64,0:02:38.56,Default,,0,0,0,,LONG -TERM TALLIES
+Dialogue: 0,0:02:38.56,0:02:39.88,Default,,0,0,0,,CLIMBED PAST 15
+Dialogue: 0,0:02:39.88,0:02:41.28,Default,,0,0,0,,,000, WITH OVER
+Dialogue: 0,0:02:41.28,0:02:42.60,Default,,0,0,0,,500 ,000 EXPOSED.
+Dialogue: 0,0:02:43.54,0:02:44.68,Default,,0,0,0,,FIVE YEARS LATER,
+Dialogue: 0,0:02:45.24,0:02:46.44,Default,,0,0,0,,UNION CARBIDE SETTLED
+Dialogue: 0,0:02:46.44,0:02:48.00,Default,,0,0,0,,FOR $470 MILLION.
+Dialogue: 0,0:02:48.76,0:02:49.78,Default,,0,0,0,,TWENTY -SIX YEARS
+Dialogue: 0,0:02:49.78,0:02:50.22,Default,,0,0,0,,LATER,
+Dialogue: 0,0:02:50.62,0:02:51.72,Default,,0,0,0,,SEVEN FORMER EXECUTIVES
+Dialogue: 0,0:02:51.72,0:02:53.08,Default,,0,0,0,,RECEIVED TWO -YEAR
+Dialogue: 0,0:02:53.08,0:02:53.60,Default,,0,0,0,,SENSES,
+Dialogue: 0,0:02:54.26,0:02:55.26,Default,,0,0,0,,ROUGHLY ONE HOUR
+Dialogue: 0,0:02:55.26,0:02:56.56,Default,,0,0,0,,BEHIND BARS FOR
+Dialogue: 0,0:02:56.56,0:02:57.84,Default,,0,0,0,,EVERY LIFE LOST.
+Dialogue: 0,0:02:58.36,0:02:59.48,Default,,0,0,0,,FOR DECADES ON,
+Dialogue: 0,0:02:59.96,0:03:00.92,Default,,0,0,0,,THE RUSTED FACTORY
+Dialogue: 0,0:03:00.92,0:03:02.24,Default,,0,0,0,,STILL STANDS IN
+Dialogue: 0,0:03:02.24,0:03:02.68,Default,,0,0,0,,BO -PAUL,
+Dialogue: 0,0:03:03.22,0:03:03.84,Default,,0,0,0,,PROOF THAT THE
+Dialogue: 0,0:03:03.84,0:03:05.54,Default,,0,0,0,,DEADLIEST DISASTERS DON'T
+Dialogue: 0,0:03:05.54,0:03:06.10,Default,,0,0,0,,HAPPEN IN A
+Dialogue: 0,0:03:06.10,0:03:06.42,Default,,0,0,0,,SECOND.
+Dialogue: 0,0:03:06.96,0:03:08.12,Default,,0,0,0,,THEY'RE BUILT ONE
+Dialogue: 0,0:03:08.12,0:03:08.82,Default,,0,0,0,,CUT CORNER AT
+Dialogue: 0,0:03:08.82,0:03:09.14,Default,,0,0,0,,A TIME.

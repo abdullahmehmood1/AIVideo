@@ -1,0 +1,3761 @@
+{
+  "model": "base",
+  "language": "en",
+  "duration": 189.2238,
+  "fps": 30,
+  "wordCount": 435,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "Months before half a million people were poisoned in their sleep,"
+    },
+    {
+      "start": 3.62,
+      "end": 7.12,
+      "text": "a local journalist printed a warning that nobody wanted to read."
+    },
+    {
+      "start": 7.62,
+      "end": 9.9,
+      "text": "Bo Paul was sitting on a volcano."
+    },
+    {
+      "start": 10.6,
+      "end": 11.26,
+      "text": "Nobody listened."
+    },
+    {
+      "start": 12.08,
+      "end": 14.9,
+      "text": "On the night of December 2, 1984,"
+    },
+    {
+      "start": 15.26,
+      "end": 19.12,
+      "text": "inside the Union Carbide Pesticide Plant in Central India,"
+    },
+    {
+      "start": 19.74,
+      "end": 24.54,
+      "text": "underground steel tank, E610 held 42 tons of methylisocyanate,"
+    },
+    {
+      "start": 25.0,
+      "end": 28.24,
+      "text": "a chemical so volatile it had to be kept ice cold,"
+    },
+    {
+      "start": 28.24,
+      "end": 30.7,
+      "text": "sealed away from even a drop of water."
+    },
+    {
+      "start": 31.34,
+      "end": 34.34,
+      "text": "Safety rules capped that tank at 60 percent full."
+    },
+    {
+      "start": 34.86,
+      "end": 36.94,
+      "text": "That night, it was packed past 75."
+    },
+    {
+      "start": 37.9,
+      "end": 40.72,
+      "text": "Sometime after 9 p.m., water got inside."
+    },
+    {
+      "start": 41.34,
+      "end": 45.0,
+      "text": "Investigators traced it to workers flushing clogged pipes"
+    },
+    {
+      "start": 45.0,
+      "end": 47.04,
+      "text": "without a steel isolation plate."
+    },
+    {
+      "start": 47.58,
+      "end": 50.86,
+      "text": "The company later claimed sabotage by a disgruntled employee."
+    },
+    {
+      "start": 51.38,
+      "end": 55.04,
+      "text": "Either way, the moment water touched the chemical,"
+    },
+    {
+      "start": 55.44,
+      "end": 57.34,
+      "text": "a runaway reaction ignited."
+    },
+    {
+      "start": 57.98,
+      "end": 62.32,
+      "text": "At 11 p.m., a control room operator watched the pressure gauge climb"
+    },
+    {
+      "start": 62.32,
+      "end": 65.44,
+      "text": "from 2 p.s. I to 10 and shrugged it off."
+    },
+    {
+      "start": 66.0,
+      "end": 67.64,
+      "text": "Faulty gauges were normal here."
+    },
+    {
+      "start": 68.2,
+      "end": 71.44,
+      "text": "90 minutes later, the needle slammed past 55."
+    },
+    {
+      "start": 72.24,
+      "end": 75.7,
+      "text": "Outside, the steel shell expanded so violently,"
+    },
+    {
+      "start": 76.24,
+      "end": 79.0,
+      "text": "it cracked the concrete slab buried above it."
+    },
+    {
+      "start": 79.64,
+      "end": 83.74,
+      "text": "Five separate safety systems existed to stop what came next."
+    },
+    {
+      "start": 84.4,
+      "end": 85.52,
+      "text": "Every single one failed."
+    },
+    {
+      "start": 86.08,
+      "end": 89.44,
+      "text": "First, the refrigeration unit meant to cool the tank,"
+    },
+    {
+      "start": 89.9,
+      "end": 93.26,
+      "text": "drained of coolant and a shut off months earlier to save money."
+    },
+    {
+      "start": 93.78,
+      "end": 97.14,
+      "text": "Second, an emergency dump tank meant to stay empty,"
+    },
+    {
+      "start": 97.6,
+      "end": 98.68,
+      "text": "already partially full."
+    },
+    {
+      "start": 99.28,
+      "end": 103.2,
+      "text": "Third, the gas scrubber designed to neutralize toxic vapor,"
+    },
+    {
+      "start": 103.8,
+      "end": 104.66,
+      "text": "offline for weeks."
+    },
+    {
+      "start": 105.42,
+      "end": 109.06,
+      "text": "Fourth, the flare tower built to burn escaping gas."
+    },
+    {
+      "start": 109.94,
+      "end": 112.12,
+      "text": "Missing a corroded pipe completely dead."
+    },
+    {
+      "start": 112.76,
+      "end": 115.64,
+      "text": "Fifth, water curtain sprayed by frantic workers."
+    },
+    {
+      "start": 116.18,
+      "end": 117.54,
+      "text": "They topped out at 10 meters."
+    },
+    {
+      "start": 118.3,
+      "end": 119.8,
+      "text": "The poison was pouring out of 30."
+    },
+    {
+      "start": 120.5,
+      "end": 123.76,
+      "text": "Just after midnight, the relief valve blew open."
+    },
+    {
+      "start": 124.28,
+      "end": 127.52,
+      "text": "A dense, heavier than air cloud rolled silently"
+    },
+    {
+      "start": 127.52,
+      "end": 131.36,
+      "text": "over the shanny towns pressed against the factory walls."
+    },
+    {
+      "start": 131.86,
+      "end": 135.62,
+      "text": "The plant's external warning siren was shut off after just minutes,"
+    },
+    {
+      "start": 136.0,
+      "end": 137.5,
+      "text": "so it wouldn't alarm a neighborhood."
+    },
+    {
+      "start": 138.22,
+      "end": 140.32,
+      "text": "Families woke up coughing blood,"
+    },
+    {
+      "start": 140.82,
+      "end": 144.2,
+      "text": "blinded as the gas burned the moisture in their eyes and lungs."
+    },
+    {
+      "start": 144.96,
+      "end": 150.12,
+      "text": "Thousands flooded hospitals where doctors weren't even told what chemical they were fighting."
+    },
+    {
+      "start": 150.72,
+      "end": 153.8,
+      "text": "By sunrise, thousands laid dead in the streets."
+    },
+    {
+      "start": 154.48,
+      "end": 157.04,
+      "text": "Official counts started near 4,000."
+    },
+    {
+      "start": 157.64,
+      "end": 160.54,
+      "text": "Long-term tallies climbed past 15,000,"
+    },
+    {
+      "start": 160.74,
+      "end": 162.6,
+      "text": "with over 500,000 exposed."
+    },
+    {
+      "start": 163.56,
+      "end": 168.0,
+      "text": "Five years later, Union Carbide settled for $470 million."
+    },
+    {
+      "start": 168.76,
+      "end": 173.6,
+      "text": "Twenty-six years later, seven former executives received two-year senses,"
+    },
+    {
+      "start": 174.26,
+      "end": 177.84,
+      "text": "roughly one hour behind bars for every life lost."
+    },
+    {
+      "start": 178.36,
+      "end": 182.68,
+      "text": "For decades on, the rusted factory still stands in Bo-Paul,"
+    },
+    {
+      "start": 183.22,
+      "end": 186.42,
+      "text": "proof that the deadliest disasters don't happen in a second."
+    },
+    {
+      "start": 186.96,
+      "end": 189.14,
+      "text": "They're built one cut corner at a time."
+    }
+  ],
+  "words": [
+    {
+      "word": "Months",
+      "start": 0.0,
+      "end": 0.28,
+      "startFrame": 0,
+      "endFrame": 8,
+      "probability": 0.716
+    },
+    {
+      "word": "before",
+      "start": 0.28,
+      "end": 0.58,
+      "startFrame": 8,
+      "endFrame": 17,
+      "probability": 0.994
+    },
+    {
+      "word": "half",
+      "start": 0.58,
+      "end": 1.0,
+      "startFrame": 17,
+      "endFrame": 30,
+      "probability": 0.943
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.14,
+      "startFrame": 30,
+      "endFrame": 34,
+      "probability": 0.966
+    },
+    {
+      "word": "million",
+      "start": 1.14,
+      "end": 1.44,
+      "startFrame": 34,
+      "endFrame": 43,
+      "probability": 0.995
+    },
+    {
+      "word": "people",
+      "start": 1.44,
+      "end": 1.84,
+      "startFrame": 43,
+      "endFrame": 55,
+      "probability": 0.963
+    },
+    {
+      "word": "were",
+      "start": 1.84,
+      "end": 2.02,
+      "startFrame": 55,
+      "endFrame": 61,
+      "probability": 0.994
+    },
+    {
+      "word": "poisoned",
+      "start": 2.02,
+      "end": 2.44,
+      "startFrame": 61,
+      "endFrame": 73,
+      "probability": 0.839
+    },
+    {
+      "word": "in",
+      "start": 2.44,
+      "end": 2.6,
+      "startFrame": 73,
+      "endFrame": 78,
+      "probability": 0.977
+    },
+    {
+      "word": "their",
+      "start": 2.6,
+      "end": 2.7,
+      "startFrame": 78,
+      "endFrame": 81,
+      "probability": 0.992
+    },
+    {
+      "word": "sleep,",
+      "start": 2.7,
+      "end": 3.08,
+      "startFrame": 81,
+      "endFrame": 92,
+      "probability": 0.988
+    },
+    {
+      "word": "a",
+      "start": 3.62,
+      "end": 3.7,
+      "startFrame": 109,
+      "endFrame": 111,
+      "probability": 0.973
+    },
+    {
+      "word": "local",
+      "start": 3.7,
+      "end": 3.98,
+      "startFrame": 111,
+      "endFrame": 119,
+      "probability": 0.997
+    },
+    {
+      "word": "journalist",
+      "start": 3.98,
+      "end": 4.54,
+      "startFrame": 119,
+      "endFrame": 136,
+      "probability": 0.951
+    },
+    {
+      "word": "printed",
+      "start": 4.54,
+      "end": 4.94,
+      "startFrame": 136,
+      "endFrame": 148,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 4.94,
+      "end": 5.14,
+      "startFrame": 148,
+      "endFrame": 154,
+      "probability": 0.994
+    },
+    {
+      "word": "warning",
+      "start": 5.14,
+      "end": 5.48,
+      "startFrame": 154,
+      "endFrame": 164,
+      "probability": 0.999
+    },
+    {
+      "word": "that",
+      "start": 5.48,
+      "end": 5.78,
+      "startFrame": 164,
+      "endFrame": 173,
+      "probability": 0.988
+    },
+    {
+      "word": "nobody",
+      "start": 5.78,
+      "end": 6.26,
+      "startFrame": 173,
+      "endFrame": 188,
+      "probability": 0.976
+    },
+    {
+      "word": "wanted",
+      "start": 6.26,
+      "end": 6.6,
+      "startFrame": 188,
+      "endFrame": 198,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 6.6,
+      "end": 6.76,
+      "startFrame": 198,
+      "endFrame": 203,
+      "probability": 0.978
+    },
+    {
+      "word": "read.",
+      "start": 6.76,
+      "end": 7.12,
+      "startFrame": 203,
+      "endFrame": 214,
+      "probability": 0.998
+    },
+    {
+      "word": "Bo",
+      "start": 7.62,
+      "end": 7.72,
+      "startFrame": 229,
+      "endFrame": 232,
+      "probability": 0.252
+    },
+    {
+      "word": "Paul",
+      "start": 7.72,
+      "end": 7.98,
+      "startFrame": 232,
+      "endFrame": 239,
+      "probability": 0.747
+    },
+    {
+      "word": "was",
+      "start": 7.98,
+      "end": 8.46,
+      "startFrame": 239,
+      "endFrame": 254,
+      "probability": 0.995
+    },
+    {
+      "word": "sitting",
+      "start": 8.46,
+      "end": 8.92,
+      "startFrame": 254,
+      "endFrame": 268,
+      "probability": 0.996
+    },
+    {
+      "word": "on",
+      "start": 8.92,
+      "end": 9.26,
+      "startFrame": 268,
+      "endFrame": 278,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 9.26,
+      "end": 9.32,
+      "startFrame": 278,
+      "endFrame": 280,
+      "probability": 0.991
+    },
+    {
+      "word": "volcano.",
+      "start": 9.32,
+      "end": 9.9,
+      "startFrame": 280,
+      "endFrame": 297,
+      "probability": 0.995
+    },
+    {
+      "word": "Nobody",
+      "start": 10.6,
+      "end": 10.82,
+      "startFrame": 318,
+      "endFrame": 325,
+      "probability": 0.95
+    },
+    {
+      "word": "listened.",
+      "start": 10.82,
+      "end": 11.26,
+      "startFrame": 325,
+      "endFrame": 338,
+      "probability": 0.98
+    },
+    {
+      "word": "On",
+      "start": 12.08,
+      "end": 12.18,
+      "startFrame": 362,
+      "endFrame": 365,
+      "probability": 0.962
+    },
+    {
+      "word": "the",
+      "start": 12.18,
+      "end": 12.26,
+      "startFrame": 365,
+      "endFrame": 368,
+      "probability": 0.972
+    },
+    {
+      "word": "night",
+      "start": 12.26,
+      "end": 12.5,
+      "startFrame": 368,
+      "endFrame": 375,
+      "probability": 0.844
+    },
+    {
+      "word": "of",
+      "start": 12.5,
+      "end": 12.66,
+      "startFrame": 375,
+      "endFrame": 380,
+      "probability": 0.998
+    },
+    {
+      "word": "December",
+      "start": 12.66,
+      "end": 13.1,
+      "startFrame": 380,
+      "endFrame": 393,
+      "probability": 0.989
+    },
+    {
+      "word": "2,",
+      "start": 13.1,
+      "end": 13.48,
+      "startFrame": 393,
+      "endFrame": 404,
+      "probability": 0.891
+    },
+    {
+      "word": "1984,",
+      "start": 14.08,
+      "end": 14.9,
+      "startFrame": 422,
+      "endFrame": 447,
+      "probability": 0.99
+    },
+    {
+      "word": "inside",
+      "start": 15.26,
+      "end": 15.94,
+      "startFrame": 458,
+      "endFrame": 478,
+      "probability": 0.976
+    },
+    {
+      "word": "the",
+      "start": 15.94,
+      "end": 16.26,
+      "startFrame": 478,
+      "endFrame": 488,
+      "probability": 0.99
+    },
+    {
+      "word": "Union",
+      "start": 16.26,
+      "end": 16.56,
+      "startFrame": 488,
+      "endFrame": 497,
+      "probability": 0.926
+    },
+    {
+      "word": "Carbide",
+      "start": 16.56,
+      "end": 17.22,
+      "startFrame": 497,
+      "endFrame": 517,
+      "probability": 0.869
+    },
+    {
+      "word": "Pesticide",
+      "start": 17.22,
+      "end": 17.8,
+      "startFrame": 517,
+      "endFrame": 534,
+      "probability": 0.865
+    },
+    {
+      "word": "Plant",
+      "start": 17.8,
+      "end": 18.12,
+      "startFrame": 534,
+      "endFrame": 544,
+      "probability": 0.831
+    },
+    {
+      "word": "in",
+      "start": 18.12,
+      "end": 18.3,
+      "startFrame": 544,
+      "endFrame": 549,
+      "probability": 0.943
+    },
+    {
+      "word": "Central",
+      "start": 18.3,
+      "end": 18.7,
+      "startFrame": 549,
+      "endFrame": 561,
+      "probability": 0.816
+    },
+    {
+      "word": "India,",
+      "start": 18.7,
+      "end": 19.12,
+      "startFrame": 561,
+      "endFrame": 574,
+      "probability": 0.973
+    },
+    {
+      "word": "underground",
+      "start": 19.74,
+      "end": 20.06,
+      "startFrame": 592,
+      "endFrame": 602,
+      "probability": 0.853
+    },
+    {
+      "word": "steel",
+      "start": 20.06,
+      "end": 20.46,
+      "startFrame": 602,
+      "endFrame": 614,
+      "probability": 0.915
+    },
+    {
+      "word": "tank,",
+      "start": 20.46,
+      "end": 20.9,
+      "startFrame": 614,
+      "endFrame": 627,
+      "probability": 0.99
+    },
+    {
+      "word": "E610",
+      "start": 21.24,
+      "end": 21.88,
+      "startFrame": 637,
+      "endFrame": 656,
+      "probability": 0.765
+    },
+    {
+      "word": "held",
+      "start": 21.88,
+      "end": 22.18,
+      "startFrame": 656,
+      "endFrame": 665,
+      "probability": 0.91
+    },
+    {
+      "word": "42",
+      "start": 22.18,
+      "end": 22.78,
+      "startFrame": 665,
+      "endFrame": 683,
+      "probability": 0.991
+    },
+    {
+      "word": "tons",
+      "start": 22.78,
+      "end": 23.26,
+      "startFrame": 683,
+      "endFrame": 698,
+      "probability": 0.933
+    },
+    {
+      "word": "of",
+      "start": 23.26,
+      "end": 23.42,
+      "startFrame": 698,
+      "endFrame": 703,
+      "probability": 0.994
+    },
+    {
+      "word": "methylisocyanate,",
+      "start": 23.42,
+      "end": 24.54,
+      "startFrame": 703,
+      "endFrame": 736,
+      "probability": 0.693
+    },
+    {
+      "word": "a",
+      "start": 25.0,
+      "end": 25.06,
+      "startFrame": 750,
+      "endFrame": 752,
+      "probability": 0.995
+    },
+    {
+      "word": "chemical",
+      "start": 25.06,
+      "end": 25.44,
+      "startFrame": 752,
+      "endFrame": 763,
+      "probability": 0.997
+    },
+    {
+      "word": "so",
+      "start": 25.44,
+      "end": 25.8,
+      "startFrame": 763,
+      "endFrame": 774,
+      "probability": 0.794
+    },
+    {
+      "word": "volatile",
+      "start": 25.8,
+      "end": 26.4,
+      "startFrame": 774,
+      "endFrame": 792,
+      "probability": 0.996
+    },
+    {
+      "word": "it",
+      "start": 26.4,
+      "end": 26.82,
+      "startFrame": 792,
+      "endFrame": 805,
+      "probability": 0.467
+    },
+    {
+      "word": "had",
+      "start": 26.82,
+      "end": 27.0,
+      "startFrame": 805,
+      "endFrame": 810,
+      "probability": 0.997
+    },
+    {
+      "word": "to",
+      "start": 27.0,
+      "end": 27.08,
+      "startFrame": 810,
+      "endFrame": 812,
+      "probability": 0.976
+    },
+    {
+      "word": "be",
+      "start": 27.08,
+      "end": 27.18,
+      "startFrame": 812,
+      "endFrame": 815,
+      "probability": 0.997
+    },
+    {
+      "word": "kept",
+      "start": 27.18,
+      "end": 27.44,
+      "startFrame": 815,
+      "endFrame": 823,
+      "probability": 0.997
+    },
+    {
+      "word": "ice",
+      "start": 27.44,
+      "end": 27.84,
+      "startFrame": 823,
+      "endFrame": 835,
+      "probability": 0.981
+    },
+    {
+      "word": "cold,",
+      "start": 27.84,
+      "end": 28.24,
+      "startFrame": 835,
+      "endFrame": 847,
+      "probability": 0.875
+    },
+    {
+      "word": "sealed",
+      "start": 28.24,
+      "end": 28.88,
+      "startFrame": 847,
+      "endFrame": 866,
+      "probability": 0.385
+    },
+    {
+      "word": "away",
+      "start": 28.88,
+      "end": 29.18,
+      "startFrame": 866,
+      "endFrame": 875,
+      "probability": 0.989
+    },
+    {
+      "word": "from",
+      "start": 29.18,
+      "end": 29.5,
+      "startFrame": 875,
+      "endFrame": 885,
+      "probability": 0.967
+    },
+    {
+      "word": "even",
+      "start": 29.5,
+      "end": 29.86,
+      "startFrame": 885,
+      "endFrame": 896,
+      "probability": 0.992
+    },
+    {
+      "word": "a",
+      "start": 29.86,
+      "end": 29.98,
+      "startFrame": 896,
+      "endFrame": 899,
+      "probability": 0.968
+    },
+    {
+      "word": "drop",
+      "start": 29.98,
+      "end": 30.2,
+      "startFrame": 899,
+      "endFrame": 906,
+      "probability": 0.996
+    },
+    {
+      "word": "of",
+      "start": 30.2,
+      "end": 30.4,
+      "startFrame": 906,
+      "endFrame": 912,
+      "probability": 0.99
+    },
+    {
+      "word": "water.",
+      "start": 30.4,
+      "end": 30.7,
+      "startFrame": 912,
+      "endFrame": 921,
+      "probability": 0.998
+    },
+    {
+      "word": "Safety",
+      "start": 31.34,
+      "end": 31.54,
+      "startFrame": 940,
+      "endFrame": 946,
+      "probability": 0.967
+    },
+    {
+      "word": "rules",
+      "start": 31.54,
+      "end": 31.86,
+      "startFrame": 946,
+      "endFrame": 956,
+      "probability": 0.981
+    },
+    {
+      "word": "capped",
+      "start": 31.86,
+      "end": 32.4,
+      "startFrame": 956,
+      "endFrame": 972,
+      "probability": 0.94
+    },
+    {
+      "word": "that",
+      "start": 32.4,
+      "end": 32.64,
+      "startFrame": 972,
+      "endFrame": 979,
+      "probability": 0.94
+    },
+    {
+      "word": "tank",
+      "start": 32.64,
+      "end": 33.0,
+      "startFrame": 979,
+      "endFrame": 990,
+      "probability": 0.992
+    },
+    {
+      "word": "at",
+      "start": 33.0,
+      "end": 33.2,
+      "startFrame": 990,
+      "endFrame": 996,
+      "probability": 0.948
+    },
+    {
+      "word": "60",
+      "start": 33.2,
+      "end": 33.62,
+      "startFrame": 996,
+      "endFrame": 1009,
+      "probability": 0.928
+    },
+    {
+      "word": "percent",
+      "start": 33.62,
+      "end": 34.0,
+      "startFrame": 1009,
+      "endFrame": 1020,
+      "probability": 0.403
+    },
+    {
+      "word": "full.",
+      "start": 34.0,
+      "end": 34.34,
+      "startFrame": 1020,
+      "endFrame": 1030,
+      "probability": 0.706
+    },
+    {
+      "word": "That",
+      "start": 34.86,
+      "end": 35.0,
+      "startFrame": 1046,
+      "endFrame": 1050,
+      "probability": 0.981
+    },
+    {
+      "word": "night,",
+      "start": 35.0,
+      "end": 35.28,
+      "startFrame": 1050,
+      "endFrame": 1058,
+      "probability": 0.998
+    },
+    {
+      "word": "it",
+      "start": 35.56,
+      "end": 35.64,
+      "startFrame": 1067,
+      "endFrame": 1069,
+      "probability": 0.99
+    },
+    {
+      "word": "was",
+      "start": 35.64,
+      "end": 35.76,
+      "startFrame": 1069,
+      "endFrame": 1073,
+      "probability": 0.997
+    },
+    {
+      "word": "packed",
+      "start": 35.76,
+      "end": 36.08,
+      "startFrame": 1073,
+      "endFrame": 1082,
+      "probability": 0.851
+    },
+    {
+      "word": "past",
+      "start": 36.08,
+      "end": 36.4,
+      "startFrame": 1082,
+      "endFrame": 1092,
+      "probability": 0.918
+    },
+    {
+      "word": "75.",
+      "start": 36.4,
+      "end": 36.94,
+      "startFrame": 1092,
+      "endFrame": 1108,
+      "probability": 0.98
+    },
+    {
+      "word": "Sometime",
+      "start": 37.9,
+      "end": 38.34,
+      "startFrame": 1137,
+      "endFrame": 1150,
+      "probability": 0.881
+    },
+    {
+      "word": "after",
+      "start": 38.34,
+      "end": 38.58,
+      "startFrame": 1150,
+      "endFrame": 1157,
+      "probability": 0.978
+    },
+    {
+      "word": "9",
+      "start": 38.58,
+      "end": 38.8,
+      "startFrame": 1157,
+      "endFrame": 1164,
+      "probability": 0.965
+    },
+    {
+      "word": "p",
+      "start": 38.8,
+      "end": 39.04,
+      "startFrame": 1164,
+      "endFrame": 1171,
+      "probability": 0.329
+    },
+    {
+      "word": ".m.,",
+      "start": 39.04,
+      "end": 39.86,
+      "startFrame": 1171,
+      "endFrame": 1196,
+      "probability": 0.834
+    },
+    {
+      "word": "water",
+      "start": 39.86,
+      "end": 39.96,
+      "startFrame": 1196,
+      "endFrame": 1199,
+      "probability": 0.967
+    },
+    {
+      "word": "got",
+      "start": 39.96,
+      "end": 40.18,
+      "startFrame": 1199,
+      "endFrame": 1205,
+      "probability": 0.998
+    },
+    {
+      "word": "inside.",
+      "start": 40.18,
+      "end": 40.72,
+      "startFrame": 1205,
+      "endFrame": 1222,
+      "probability": 0.992
+    },
+    {
+      "word": "Investigators",
+      "start": 41.34,
+      "end": 42.04,
+      "startFrame": 1240,
+      "endFrame": 1261,
+      "probability": 0.927
+    },
+    {
+      "word": "traced",
+      "start": 42.04,
+      "end": 42.46,
+      "startFrame": 1261,
+      "endFrame": 1274,
+      "probability": 0.856
+    },
+    {
+      "word": "it",
+      "start": 42.46,
+      "end": 42.66,
+      "startFrame": 1274,
+      "endFrame": 1280,
+      "probability": 0.98
+    },
+    {
+      "word": "to",
+      "start": 42.66,
+      "end": 42.8,
+      "startFrame": 1280,
+      "endFrame": 1284,
+      "probability": 0.994
+    },
+    {
+      "word": "workers",
+      "start": 42.8,
+      "end": 43.18,
+      "startFrame": 1284,
+      "endFrame": 1295,
+      "probability": 0.883
+    },
+    {
+      "word": "flushing",
+      "start": 43.18,
+      "end": 44.0,
+      "startFrame": 1295,
+      "endFrame": 1320,
+      "probability": 0.79
+    },
+    {
+      "word": "clogged",
+      "start": 44.0,
+      "end": 44.7,
+      "startFrame": 1320,
+      "endFrame": 1341,
+      "probability": 0.721
+    },
+    {
+      "word": "pipes",
+      "start": 44.7,
+      "end": 45.0,
+      "startFrame": 1341,
+      "endFrame": 1350,
+      "probability": 0.995
+    },
+    {
+      "word": "without",
+      "start": 45.0,
+      "end": 45.62,
+      "startFrame": 1350,
+      "endFrame": 1369,
+      "probability": 0.924
+    },
+    {
+      "word": "a",
+      "start": 45.62,
+      "end": 45.78,
+      "startFrame": 1369,
+      "endFrame": 1373,
+      "probability": 0.988
+    },
+    {
+      "word": "steel",
+      "start": 45.78,
+      "end": 46.08,
+      "startFrame": 1373,
+      "endFrame": 1382,
+      "probability": 0.929
+    },
+    {
+      "word": "isolation",
+      "start": 46.08,
+      "end": 46.54,
+      "startFrame": 1382,
+      "endFrame": 1396,
+      "probability": 0.962
+    },
+    {
+      "word": "plate.",
+      "start": 46.54,
+      "end": 47.04,
+      "startFrame": 1396,
+      "endFrame": 1411,
+      "probability": 0.997
+    },
+    {
+      "word": "The",
+      "start": 47.58,
+      "end": 47.68,
+      "startFrame": 1427,
+      "endFrame": 1430,
+      "probability": 0.995
+    },
+    {
+      "word": "company",
+      "start": 47.68,
+      "end": 47.96,
+      "startFrame": 1430,
+      "endFrame": 1439,
+      "probability": 0.997
+    },
+    {
+      "word": "later",
+      "start": 47.96,
+      "end": 48.3,
+      "startFrame": 1439,
+      "endFrame": 1449,
+      "probability": 0.998
+    },
+    {
+      "word": "claimed",
+      "start": 48.3,
+      "end": 48.66,
+      "startFrame": 1449,
+      "endFrame": 1460,
+      "probability": 0.971
+    },
+    {
+      "word": "sabotage",
+      "start": 48.66,
+      "end": 49.54,
+      "startFrame": 1460,
+      "endFrame": 1486,
+      "probability": 0.968
+    },
+    {
+      "word": "by",
+      "start": 49.54,
+      "end": 49.72,
+      "startFrame": 1486,
+      "endFrame": 1492,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 49.72,
+      "end": 49.84,
+      "startFrame": 1492,
+      "endFrame": 1495,
+      "probability": 0.431
+    },
+    {
+      "word": "disgruntled",
+      "start": 49.84,
+      "end": 50.38,
+      "startFrame": 1495,
+      "endFrame": 1511,
+      "probability": 0.997
+    },
+    {
+      "word": "employee.",
+      "start": 50.38,
+      "end": 50.86,
+      "startFrame": 1511,
+      "endFrame": 1526,
+      "probability": 0.98
+    },
+    {
+      "word": "Either",
+      "start": 51.38,
+      "end": 51.62,
+      "startFrame": 1541,
+      "endFrame": 1549,
+      "probability": 0.975
+    },
+    {
+      "word": "way,",
+      "start": 51.62,
+      "end": 51.96,
+      "startFrame": 1549,
+      "endFrame": 1559,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 52.32,
+      "end": 52.74,
+      "startFrame": 1570,
+      "endFrame": 1582,
+      "probability": 0.994
+    },
+    {
+      "word": "moment",
+      "start": 52.74,
+      "end": 53.08,
+      "startFrame": 1582,
+      "endFrame": 1592,
+      "probability": 0.995
+    },
+    {
+      "word": "water",
+      "start": 53.08,
+      "end": 53.66,
+      "startFrame": 1592,
+      "endFrame": 1610,
+      "probability": 0.989
+    },
+    {
+      "word": "touched",
+      "start": 53.66,
+      "end": 54.36,
+      "startFrame": 1610,
+      "endFrame": 1631,
+      "probability": 0.982
+    },
+    {
+      "word": "the",
+      "start": 54.36,
+      "end": 54.6,
+      "startFrame": 1631,
+      "endFrame": 1638,
+      "probability": 0.996
+    },
+    {
+      "word": "chemical,",
+      "start": 54.6,
+      "end": 55.04,
+      "startFrame": 1638,
+      "endFrame": 1651,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 55.44,
+      "end": 55.64,
+      "startFrame": 1663,
+      "endFrame": 1669,
+      "probability": 0.971
+    },
+    {
+      "word": "runaway",
+      "start": 55.64,
+      "end": 56.18,
+      "startFrame": 1669,
+      "endFrame": 1685,
+      "probability": 0.932
+    },
+    {
+      "word": "reaction",
+      "start": 56.18,
+      "end": 56.82,
+      "startFrame": 1685,
+      "endFrame": 1705,
+      "probability": 0.996
+    },
+    {
+      "word": "ignited.",
+      "start": 56.82,
+      "end": 57.34,
+      "startFrame": 1705,
+      "endFrame": 1720,
+      "probability": 0.996
+    },
+    {
+      "word": "At",
+      "start": 57.88,
+      "end": 58.22,
+      "startFrame": 1736,
+      "endFrame": 1747,
+      "probability": 0.217
+    },
+    {
+      "word": "11",
+      "start": 58.22,
+      "end": 58.5,
+      "startFrame": 1747,
+      "endFrame": 1755,
+      "probability": 0.934
+    },
+    {
+      "word": "p",
+      "start": 58.5,
+      "end": 58.8,
+      "startFrame": 1755,
+      "endFrame": 1764,
+      "probability": 0.273
+    },
+    {
+      "word": ".m.,",
+      "start": 58.8,
+      "end": 59.64,
+      "startFrame": 1764,
+      "endFrame": 1789,
+      "probability": 0.866
+    },
+    {
+      "word": "a",
+      "start": 59.64,
+      "end": 59.76,
+      "startFrame": 1789,
+      "endFrame": 1793,
+      "probability": 0.912
+    },
+    {
+      "word": "control",
+      "start": 59.76,
+      "end": 60.08,
+      "startFrame": 1793,
+      "endFrame": 1802,
+      "probability": 0.945
+    },
+    {
+      "word": "room",
+      "start": 60.08,
+      "end": 60.32,
+      "startFrame": 1802,
+      "endFrame": 1810,
+      "probability": 0.844
+    },
+    {
+      "word": "operator",
+      "start": 60.32,
+      "end": 60.8,
+      "startFrame": 1810,
+      "endFrame": 1824,
+      "probability": 0.993
+    },
+    {
+      "word": "watched",
+      "start": 60.8,
+      "end": 61.18,
+      "startFrame": 1824,
+      "endFrame": 1835,
+      "probability": 0.954
+    },
+    {
+      "word": "the",
+      "start": 61.18,
+      "end": 61.38,
+      "startFrame": 1835,
+      "endFrame": 1841,
+      "probability": 0.978
+    },
+    {
+      "word": "pressure",
+      "start": 61.38,
+      "end": 61.66,
+      "startFrame": 1841,
+      "endFrame": 1850,
+      "probability": 0.975
+    },
+    {
+      "word": "gauge",
+      "start": 61.66,
+      "end": 61.94,
+      "startFrame": 1850,
+      "endFrame": 1858,
+      "probability": 0.992
+    },
+    {
+      "word": "climb",
+      "start": 61.94,
+      "end": 62.32,
+      "startFrame": 1858,
+      "endFrame": 1870,
+      "probability": 0.982
+    },
+    {
+      "word": "from",
+      "start": 62.32,
+      "end": 62.62,
+      "startFrame": 1870,
+      "endFrame": 1879,
+      "probability": 0.98
+    },
+    {
+      "word": "2",
+      "start": 62.62,
+      "end": 62.9,
+      "startFrame": 1879,
+      "endFrame": 1887,
+      "probability": 0.82
+    },
+    {
+      "word": "p",
+      "start": 62.9,
+      "end": 63.12,
+      "startFrame": 1887,
+      "endFrame": 1894,
+      "probability": 0.839
+    },
+    {
+      "word": ".s.",
+      "start": 63.12,
+      "end": 63.34,
+      "startFrame": 1894,
+      "endFrame": 1900,
+      "probability": 0.983
+    },
+    {
+      "word": "I",
+      "start": 63.6,
+      "end": 63.66,
+      "startFrame": 1908,
+      "endFrame": 1910,
+      "probability": 0.143
+    },
+    {
+      "word": "to",
+      "start": 63.66,
+      "end": 63.76,
+      "startFrame": 1910,
+      "endFrame": 1913,
+      "probability": 0.451
+    },
+    {
+      "word": "10",
+      "start": 63.76,
+      "end": 64.06,
+      "startFrame": 1913,
+      "endFrame": 1922,
+      "probability": 0.955
+    },
+    {
+      "word": "and",
+      "start": 64.06,
+      "end": 64.68,
+      "startFrame": 1922,
+      "endFrame": 1940,
+      "probability": 0.741
+    },
+    {
+      "word": "shrugged",
+      "start": 64.68,
+      "end": 65.06,
+      "startFrame": 1940,
+      "endFrame": 1952,
+      "probability": 0.99
+    },
+    {
+      "word": "it",
+      "start": 65.06,
+      "end": 65.1,
+      "startFrame": 1952,
+      "endFrame": 1953,
+      "probability": 0.995
+    },
+    {
+      "word": "off.",
+      "start": 65.1,
+      "end": 65.44,
+      "startFrame": 1953,
+      "endFrame": 1963,
+      "probability": 0.992
+    },
+    {
+      "word": "Faulty",
+      "start": 66.0,
+      "end": 66.36,
+      "startFrame": 1980,
+      "endFrame": 1991,
+      "probability": 0.814
+    },
+    {
+      "word": "gauges",
+      "start": 66.36,
+      "end": 66.76,
+      "startFrame": 1991,
+      "endFrame": 2003,
+      "probability": 0.99
+    },
+    {
+      "word": "were",
+      "start": 66.76,
+      "end": 66.98,
+      "startFrame": 2003,
+      "endFrame": 2009,
+      "probability": 0.997
+    },
+    {
+      "word": "normal",
+      "start": 66.98,
+      "end": 67.32,
+      "startFrame": 2009,
+      "endFrame": 2020,
+      "probability": 0.994
+    },
+    {
+      "word": "here.",
+      "start": 67.32,
+      "end": 67.64,
+      "startFrame": 2020,
+      "endFrame": 2029,
+      "probability": 0.979
+    },
+    {
+      "word": "90",
+      "start": 68.2,
+      "end": 68.4,
+      "startFrame": 2046,
+      "endFrame": 2052,
+      "probability": 0.612
+    },
+    {
+      "word": "minutes",
+      "start": 68.4,
+      "end": 68.6,
+      "startFrame": 2052,
+      "endFrame": 2058,
+      "probability": 0.976
+    },
+    {
+      "word": "later,",
+      "start": 68.6,
+      "end": 69.0,
+      "startFrame": 2058,
+      "endFrame": 2070,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 69.42,
+      "end": 69.48,
+      "startFrame": 2083,
+      "endFrame": 2084,
+      "probability": 0.985
+    },
+    {
+      "word": "needle",
+      "start": 69.48,
+      "end": 69.74,
+      "startFrame": 2084,
+      "endFrame": 2092,
+      "probability": 0.745
+    },
+    {
+      "word": "slammed",
+      "start": 69.74,
+      "end": 70.24,
+      "startFrame": 2092,
+      "endFrame": 2107,
+      "probability": 0.981
+    },
+    {
+      "word": "past",
+      "start": 70.24,
+      "end": 70.74,
+      "startFrame": 2107,
+      "endFrame": 2122,
+      "probability": 0.991
+    },
+    {
+      "word": "55.",
+      "start": 70.74,
+      "end": 71.44,
+      "startFrame": 2122,
+      "endFrame": 2143,
+      "probability": 0.981
+    },
+    {
+      "word": "Outside,",
+      "start": 72.24,
+      "end": 72.64,
+      "startFrame": 2167,
+      "endFrame": 2179,
+      "probability": 0.959
+    },
+    {
+      "word": "the",
+      "start": 73.24,
+      "end": 73.32,
+      "startFrame": 2197,
+      "endFrame": 2200,
+      "probability": 0.998
+    },
+    {
+      "word": "steel",
+      "start": 73.32,
+      "end": 73.58,
+      "startFrame": 2200,
+      "endFrame": 2207,
+      "probability": 0.913
+    },
+    {
+      "word": "shell",
+      "start": 73.58,
+      "end": 73.84,
+      "startFrame": 2207,
+      "endFrame": 2215,
+      "probability": 0.985
+    },
+    {
+      "word": "expanded",
+      "start": 73.84,
+      "end": 74.48,
+      "startFrame": 2215,
+      "endFrame": 2234,
+      "probability": 0.997
+    },
+    {
+      "word": "so",
+      "start": 74.48,
+      "end": 75.06,
+      "startFrame": 2234,
+      "endFrame": 2252,
+      "probability": 0.966
+    },
+    {
+      "word": "violently,",
+      "start": 75.06,
+      "end": 75.7,
+      "startFrame": 2252,
+      "endFrame": 2271,
+      "probability": 0.996
+    },
+    {
+      "word": "it",
+      "start": 76.24,
+      "end": 76.32,
+      "startFrame": 2287,
+      "endFrame": 2290,
+      "probability": 0.995
+    },
+    {
+      "word": "cracked",
+      "start": 76.32,
+      "end": 76.64,
+      "startFrame": 2290,
+      "endFrame": 2299,
+      "probability": 0.995
+    },
+    {
+      "word": "the",
+      "start": 76.64,
+      "end": 76.94,
+      "startFrame": 2299,
+      "endFrame": 2308,
+      "probability": 0.993
+    },
+    {
+      "word": "concrete",
+      "start": 76.94,
+      "end": 77.44,
+      "startFrame": 2308,
+      "endFrame": 2323,
+      "probability": 0.999
+    },
+    {
+      "word": "slab",
+      "start": 77.44,
+      "end": 77.98,
+      "startFrame": 2323,
+      "endFrame": 2339,
+      "probability": 0.998
+    },
+    {
+      "word": "buried",
+      "start": 77.98,
+      "end": 78.48,
+      "startFrame": 2339,
+      "endFrame": 2354,
+      "probability": 0.985
+    },
+    {
+      "word": "above",
+      "start": 78.48,
+      "end": 78.74,
+      "startFrame": 2354,
+      "endFrame": 2362,
+      "probability": 0.989
+    },
+    {
+      "word": "it.",
+      "start": 78.74,
+      "end": 79.0,
+      "startFrame": 2362,
+      "endFrame": 2370,
+      "probability": 0.983
+    },
+    {
+      "word": "Five",
+      "start": 79.64,
+      "end": 79.92,
+      "startFrame": 2389,
+      "endFrame": 2398,
+      "probability": 0.466
+    },
+    {
+      "word": "separate",
+      "start": 79.92,
+      "end": 80.3,
+      "startFrame": 2398,
+      "endFrame": 2409,
+      "probability": 0.947
+    },
+    {
+      "word": "safety",
+      "start": 80.3,
+      "end": 80.76,
+      "startFrame": 2409,
+      "endFrame": 2423,
+      "probability": 0.989
+    },
+    {
+      "word": "systems",
+      "start": 80.76,
+      "end": 81.34,
+      "startFrame": 2423,
+      "endFrame": 2440,
+      "probability": 0.997
+    },
+    {
+      "word": "existed",
+      "start": 81.34,
+      "end": 82.04,
+      "startFrame": 2440,
+      "endFrame": 2461,
+      "probability": 0.986
+    },
+    {
+      "word": "to",
+      "start": 82.04,
+      "end": 82.36,
+      "startFrame": 2461,
+      "endFrame": 2471,
+      "probability": 0.997
+    },
+    {
+      "word": "stop",
+      "start": 82.36,
+      "end": 82.7,
+      "startFrame": 2471,
+      "endFrame": 2481,
+      "probability": 0.999
+    },
+    {
+      "word": "what",
+      "start": 82.7,
+      "end": 83.1,
+      "startFrame": 2481,
+      "endFrame": 2493,
+      "probability": 0.93
+    },
+    {
+      "word": "came",
+      "start": 83.1,
+      "end": 83.34,
+      "startFrame": 2493,
+      "endFrame": 2500,
+      "probability": 0.992
+    },
+    {
+      "word": "next.",
+      "start": 83.34,
+      "end": 83.74,
+      "startFrame": 2500,
+      "endFrame": 2512,
+      "probability": 0.997
+    },
+    {
+      "word": "Every",
+      "start": 84.4,
+      "end": 84.58,
+      "startFrame": 2532,
+      "endFrame": 2537,
+      "probability": 0.98
+    },
+    {
+      "word": "single",
+      "start": 84.58,
+      "end": 84.86,
+      "startFrame": 2537,
+      "endFrame": 2546,
+      "probability": 0.997
+    },
+    {
+      "word": "one",
+      "start": 84.86,
+      "end": 85.12,
+      "startFrame": 2546,
+      "endFrame": 2554,
+      "probability": 0.978
+    },
+    {
+      "word": "failed.",
+      "start": 85.12,
+      "end": 85.52,
+      "startFrame": 2554,
+      "endFrame": 2566,
+      "probability": 0.994
+    },
+    {
+      "word": "First,",
+      "start": 86.06,
+      "end": 86.4,
+      "startFrame": 2582,
+      "endFrame": 2592,
+      "probability": 0.487
+    },
+    {
+      "word": "the",
+      "start": 87.0,
+      "end": 87.2,
+      "startFrame": 2610,
+      "endFrame": 2616,
+      "probability": 0.939
+    },
+    {
+      "word": "refrigeration",
+      "start": 87.2,
+      "end": 87.9,
+      "startFrame": 2616,
+      "endFrame": 2637,
+      "probability": 0.98
+    },
+    {
+      "word": "unit",
+      "start": 87.9,
+      "end": 88.14,
+      "startFrame": 2637,
+      "endFrame": 2644,
+      "probability": 0.999
+    },
+    {
+      "word": "meant",
+      "start": 88.14,
+      "end": 88.38,
+      "startFrame": 2644,
+      "endFrame": 2651,
+      "probability": 0.994
+    },
+    {
+      "word": "to",
+      "start": 88.38,
+      "end": 88.64,
+      "startFrame": 2651,
+      "endFrame": 2659,
+      "probability": 0.994
+    },
+    {
+      "word": "cool",
+      "start": 88.64,
+      "end": 88.92,
+      "startFrame": 2659,
+      "endFrame": 2668,
+      "probability": 0.981
+    },
+    {
+      "word": "the",
+      "start": 88.92,
+      "end": 89.12,
+      "startFrame": 2668,
+      "endFrame": 2674,
+      "probability": 0.993
+    },
+    {
+      "word": "tank,",
+      "start": 89.12,
+      "end": 89.44,
+      "startFrame": 2674,
+      "endFrame": 2683,
+      "probability": 0.997
+    },
+    {
+      "word": "drained",
+      "start": 89.9,
+      "end": 90.1,
+      "startFrame": 2697,
+      "endFrame": 2703,
+      "probability": 0.719
+    },
+    {
+      "word": "of",
+      "start": 90.1,
+      "end": 90.26,
+      "startFrame": 2703,
+      "endFrame": 2708,
+      "probability": 0.99
+    },
+    {
+      "word": "coolant",
+      "start": 90.26,
+      "end": 90.8,
+      "startFrame": 2708,
+      "endFrame": 2724,
+      "probability": 0.983
+    },
+    {
+      "word": "and",
+      "start": 90.8,
+      "end": 91.06,
+      "startFrame": 2724,
+      "endFrame": 2732,
+      "probability": 0.804
+    },
+    {
+      "word": "a",
+      "start": 91.06,
+      "end": 91.18,
+      "startFrame": 2732,
+      "endFrame": 2735,
+      "probability": 0.354
+    },
+    {
+      "word": "shut",
+      "start": 91.18,
+      "end": 91.44,
+      "startFrame": 2735,
+      "endFrame": 2743,
+      "probability": 0.956
+    },
+    {
+      "word": "off",
+      "start": 91.44,
+      "end": 91.66,
+      "startFrame": 2743,
+      "endFrame": 2750,
+      "probability": 0.428
+    },
+    {
+      "word": "months",
+      "start": 91.66,
+      "end": 91.92,
+      "startFrame": 2750,
+      "endFrame": 2758,
+      "probability": 0.934
+    },
+    {
+      "word": "earlier",
+      "start": 91.92,
+      "end": 92.46,
+      "startFrame": 2758,
+      "endFrame": 2774,
+      "probability": 0.987
+    },
+    {
+      "word": "to",
+      "start": 92.46,
+      "end": 92.68,
+      "startFrame": 2774,
+      "endFrame": 2780,
+      "probability": 0.983
+    },
+    {
+      "word": "save",
+      "start": 92.68,
+      "end": 92.92,
+      "startFrame": 2780,
+      "endFrame": 2788,
+      "probability": 0.999
+    },
+    {
+      "word": "money.",
+      "start": 92.92,
+      "end": 93.26,
+      "startFrame": 2788,
+      "endFrame": 2798,
+      "probability": 0.997
+    },
+    {
+      "word": "Second,",
+      "start": 93.78,
+      "end": 94.14,
+      "startFrame": 2813,
+      "endFrame": 2824,
+      "probability": 0.976
+    },
+    {
+      "word": "an",
+      "start": 94.76,
+      "end": 94.86,
+      "startFrame": 2843,
+      "endFrame": 2846,
+      "probability": 0.979
+    },
+    {
+      "word": "emergency",
+      "start": 94.86,
+      "end": 95.32,
+      "startFrame": 2846,
+      "endFrame": 2860,
+      "probability": 0.992
+    },
+    {
+      "word": "dump",
+      "start": 95.32,
+      "end": 95.66,
+      "startFrame": 2860,
+      "endFrame": 2870,
+      "probability": 0.901
+    },
+    {
+      "word": "tank",
+      "start": 95.66,
+      "end": 96.14,
+      "startFrame": 2870,
+      "endFrame": 2884,
+      "probability": 0.99
+    },
+    {
+      "word": "meant",
+      "start": 96.14,
+      "end": 96.32,
+      "startFrame": 2884,
+      "endFrame": 2890,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 96.32,
+      "end": 96.5,
+      "startFrame": 2890,
+      "endFrame": 2895,
+      "probability": 0.998
+    },
+    {
+      "word": "stay",
+      "start": 96.5,
+      "end": 96.76,
+      "startFrame": 2895,
+      "endFrame": 2903,
+      "probability": 0.998
+    },
+    {
+      "word": "empty,",
+      "start": 96.76,
+      "end": 97.14,
+      "startFrame": 2903,
+      "endFrame": 2914,
+      "probability": 0.998
+    },
+    {
+      "word": "already",
+      "start": 97.6,
+      "end": 97.8,
+      "startFrame": 2928,
+      "endFrame": 2934,
+      "probability": 0.99
+    },
+    {
+      "word": "partially",
+      "start": 97.8,
+      "end": 98.3,
+      "startFrame": 2934,
+      "endFrame": 2949,
+      "probability": 0.99
+    },
+    {
+      "word": "full.",
+      "start": 98.3,
+      "end": 98.68,
+      "startFrame": 2949,
+      "endFrame": 2960,
+      "probability": 0.995
+    },
+    {
+      "word": "Third,",
+      "start": 99.28,
+      "end": 99.5,
+      "startFrame": 2978,
+      "endFrame": 2985,
+      "probability": 0.956
+    },
+    {
+      "word": "the",
+      "start": 100.12,
+      "end": 100.2,
+      "startFrame": 3004,
+      "endFrame": 3006,
+      "probability": 0.994
+    },
+    {
+      "word": "gas",
+      "start": 100.2,
+      "end": 100.42,
+      "startFrame": 3006,
+      "endFrame": 3013,
+      "probability": 0.992
+    },
+    {
+      "word": "scrubber",
+      "start": 100.42,
+      "end": 100.86,
+      "startFrame": 3013,
+      "endFrame": 3026,
+      "probability": 0.927
+    },
+    {
+      "word": "designed",
+      "start": 100.86,
+      "end": 101.22,
+      "startFrame": 3026,
+      "endFrame": 3037,
+      "probability": 0.995
+    },
+    {
+      "word": "to",
+      "start": 101.22,
+      "end": 101.6,
+      "startFrame": 3037,
+      "endFrame": 3048,
+      "probability": 0.999
+    },
+    {
+      "word": "neutralize",
+      "start": 101.6,
+      "end": 102.38,
+      "startFrame": 3048,
+      "endFrame": 3071,
+      "probability": 0.986
+    },
+    {
+      "word": "toxic",
+      "start": 102.38,
+      "end": 102.74,
+      "startFrame": 3071,
+      "endFrame": 3082,
+      "probability": 0.989
+    },
+    {
+      "word": "vapor,",
+      "start": 102.74,
+      "end": 103.2,
+      "startFrame": 3082,
+      "endFrame": 3096,
+      "probability": 0.931
+    },
+    {
+      "word": "offline",
+      "start": 103.8,
+      "end": 104.12,
+      "startFrame": 3114,
+      "endFrame": 3124,
+      "probability": 0.792
+    },
+    {
+      "word": "for",
+      "start": 104.12,
+      "end": 104.4,
+      "startFrame": 3124,
+      "endFrame": 3132,
+      "probability": 0.993
+    },
+    {
+      "word": "weeks.",
+      "start": 104.4,
+      "end": 104.66,
+      "startFrame": 3132,
+      "endFrame": 3140,
+      "probability": 0.997
+    },
+    {
+      "word": "Fourth,",
+      "start": 105.42,
+      "end": 105.78,
+      "startFrame": 3163,
+      "endFrame": 3173,
+      "probability": 0.957
+    },
+    {
+      "word": "the",
+      "start": 106.22,
+      "end": 106.26,
+      "startFrame": 3187,
+      "endFrame": 3188,
+      "probability": 0.995
+    },
+    {
+      "word": "flare",
+      "start": 106.26,
+      "end": 106.48,
+      "startFrame": 3188,
+      "endFrame": 3194,
+      "probability": 0.47
+    },
+    {
+      "word": "tower",
+      "start": 106.48,
+      "end": 106.82,
+      "startFrame": 3194,
+      "endFrame": 3205,
+      "probability": 0.962
+    },
+    {
+      "word": "built",
+      "start": 106.82,
+      "end": 107.24,
+      "startFrame": 3205,
+      "endFrame": 3217,
+      "probability": 0.877
+    },
+    {
+      "word": "to",
+      "start": 107.24,
+      "end": 107.54,
+      "startFrame": 3217,
+      "endFrame": 3226,
+      "probability": 0.993
+    },
+    {
+      "word": "burn",
+      "start": 107.54,
+      "end": 107.88,
+      "startFrame": 3226,
+      "endFrame": 3236,
+      "probability": 0.997
+    },
+    {
+      "word": "escaping",
+      "start": 107.88,
+      "end": 108.64,
+      "startFrame": 3236,
+      "endFrame": 3259,
+      "probability": 0.627
+    },
+    {
+      "word": "gas.",
+      "start": 108.64,
+      "end": 109.06,
+      "startFrame": 3259,
+      "endFrame": 3272,
+      "probability": 0.995
+    },
+    {
+      "word": "Missing",
+      "start": 109.94,
+      "end": 110.2,
+      "startFrame": 3298,
+      "endFrame": 3306,
+      "probability": 0.986
+    },
+    {
+      "word": "a",
+      "start": 110.2,
+      "end": 110.28,
+      "startFrame": 3306,
+      "endFrame": 3308,
+      "probability": 0.993
+    },
+    {
+      "word": "corroded",
+      "start": 110.28,
+      "end": 110.66,
+      "startFrame": 3308,
+      "endFrame": 3320,
+      "probability": 0.983
+    },
+    {
+      "word": "pipe",
+      "start": 110.66,
+      "end": 110.96,
+      "startFrame": 3320,
+      "endFrame": 3329,
+      "probability": 0.994
+    },
+    {
+      "word": "completely",
+      "start": 110.96,
+      "end": 111.68,
+      "startFrame": 3329,
+      "endFrame": 3350,
+      "probability": 0.332
+    },
+    {
+      "word": "dead.",
+      "start": 111.68,
+      "end": 112.12,
+      "startFrame": 3350,
+      "endFrame": 3364,
+      "probability": 0.998
+    },
+    {
+      "word": "Fifth,",
+      "start": 112.65,
+      "end": 113.0,
+      "startFrame": 3380,
+      "endFrame": 3390,
+      "probability": 0.121
+    },
+    {
+      "word": "water",
+      "start": 113.48,
+      "end": 113.76,
+      "startFrame": 3404,
+      "endFrame": 3413,
+      "probability": 0.587
+    },
+    {
+      "word": "curtain",
+      "start": 113.76,
+      "end": 114.16,
+      "startFrame": 3413,
+      "endFrame": 3425,
+      "probability": 0.881
+    },
+    {
+      "word": "sprayed",
+      "start": 114.16,
+      "end": 114.56,
+      "startFrame": 3425,
+      "endFrame": 3437,
+      "probability": 0.96
+    },
+    {
+      "word": "by",
+      "start": 114.56,
+      "end": 114.82,
+      "startFrame": 3437,
+      "endFrame": 3445,
+      "probability": 0.997
+    },
+    {
+      "word": "frantic",
+      "start": 114.82,
+      "end": 115.2,
+      "startFrame": 3445,
+      "endFrame": 3456,
+      "probability": 0.965
+    },
+    {
+      "word": "workers.",
+      "start": 115.2,
+      "end": 115.64,
+      "startFrame": 3456,
+      "endFrame": 3469,
+      "probability": 0.991
+    },
+    {
+      "word": "They",
+      "start": 116.18,
+      "end": 116.28,
+      "startFrame": 3485,
+      "endFrame": 3488,
+      "probability": 0.983
+    },
+    {
+      "word": "topped",
+      "start": 116.28,
+      "end": 116.56,
+      "startFrame": 3488,
+      "endFrame": 3497,
+      "probability": 0.957
+    },
+    {
+      "word": "out",
+      "start": 116.56,
+      "end": 116.84,
+      "startFrame": 3497,
+      "endFrame": 3505,
+      "probability": 0.991
+    },
+    {
+      "word": "at",
+      "start": 116.84,
+      "end": 117.0,
+      "startFrame": 3505,
+      "endFrame": 3510,
+      "probability": 0.99
+    },
+    {
+      "word": "10",
+      "start": 117.0,
+      "end": 117.26,
+      "startFrame": 3510,
+      "endFrame": 3518,
+      "probability": 0.757
+    },
+    {
+      "word": "meters.",
+      "start": 117.26,
+      "end": 117.54,
+      "startFrame": 3518,
+      "endFrame": 3526,
+      "probability": 0.844
+    },
+    {
+      "word": "The",
+      "start": 118.3,
+      "end": 118.36,
+      "startFrame": 3549,
+      "endFrame": 3551,
+      "probability": 0.985
+    },
+    {
+      "word": "poison",
+      "start": 118.36,
+      "end": 118.68,
+      "startFrame": 3551,
+      "endFrame": 3560,
+      "probability": 0.962
+    },
+    {
+      "word": "was",
+      "start": 118.68,
+      "end": 118.92,
+      "startFrame": 3560,
+      "endFrame": 3568,
+      "probability": 0.998
+    },
+    {
+      "word": "pouring",
+      "start": 118.92,
+      "end": 119.2,
+      "startFrame": 3568,
+      "endFrame": 3576,
+      "probability": 0.99
+    },
+    {
+      "word": "out",
+      "start": 119.2,
+      "end": 119.4,
+      "startFrame": 3576,
+      "endFrame": 3582,
+      "probability": 0.994
+    },
+    {
+      "word": "of",
+      "start": 119.4,
+      "end": 119.46,
+      "startFrame": 3582,
+      "endFrame": 3584,
+      "probability": 0.847
+    },
+    {
+      "word": "30.",
+      "start": 119.46,
+      "end": 119.8,
+      "startFrame": 3584,
+      "endFrame": 3594,
+      "probability": 0.953
+    },
+    {
+      "word": "Just",
+      "start": 120.5,
+      "end": 120.74,
+      "startFrame": 3615,
+      "endFrame": 3622,
+      "probability": 0.986
+    },
+    {
+      "word": "after",
+      "start": 120.74,
+      "end": 121.04,
+      "startFrame": 3622,
+      "endFrame": 3631,
+      "probability": 0.992
+    },
+    {
+      "word": "midnight,",
+      "start": 121.04,
+      "end": 121.4,
+      "startFrame": 3631,
+      "endFrame": 3642,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 121.84,
+      "end": 121.94,
+      "startFrame": 3655,
+      "endFrame": 3658,
+      "probability": 0.988
+    },
+    {
+      "word": "relief",
+      "start": 121.94,
+      "end": 122.32,
+      "startFrame": 3658,
+      "endFrame": 3670,
+      "probability": 0.995
+    },
+    {
+      "word": "valve",
+      "start": 122.32,
+      "end": 122.88,
+      "startFrame": 3670,
+      "endFrame": 3686,
+      "probability": 0.887
+    },
+    {
+      "word": "blew",
+      "start": 122.88,
+      "end": 123.3,
+      "startFrame": 3686,
+      "endFrame": 3699,
+      "probability": 0.99
+    },
+    {
+      "word": "open.",
+      "start": 123.3,
+      "end": 123.76,
+      "startFrame": 3699,
+      "endFrame": 3713,
+      "probability": 0.998
+    },
+    {
+      "word": "A",
+      "start": 124.28,
+      "end": 124.34,
+      "startFrame": 3728,
+      "endFrame": 3730,
+      "probability": 0.872
+    },
+    {
+      "word": "dense,",
+      "start": 124.34,
+      "end": 124.6,
+      "startFrame": 3730,
+      "endFrame": 3738,
+      "probability": 0.812
+    },
+    {
+      "word": "heavier",
+      "start": 125.16,
+      "end": 125.46,
+      "startFrame": 3755,
+      "endFrame": 3764,
+      "probability": 0.997
+    },
+    {
+      "word": "than",
+      "start": 125.46,
+      "end": 125.64,
+      "startFrame": 3764,
+      "endFrame": 3769,
+      "probability": 0.842
+    },
+    {
+      "word": "air",
+      "start": 125.64,
+      "end": 125.84,
+      "startFrame": 3769,
+      "endFrame": 3775,
+      "probability": 0.981
+    },
+    {
+      "word": "cloud",
+      "start": 125.84,
+      "end": 126.24,
+      "startFrame": 3775,
+      "endFrame": 3787,
+      "probability": 0.697
+    },
+    {
+      "word": "rolled",
+      "start": 126.24,
+      "end": 126.8,
+      "startFrame": 3787,
+      "endFrame": 3804,
+      "probability": 0.974
+    },
+    {
+      "word": "silently",
+      "start": 126.8,
+      "end": 127.52,
+      "startFrame": 3804,
+      "endFrame": 3826,
+      "probability": 0.993
+    },
+    {
+      "word": "over",
+      "start": 127.52,
+      "end": 128.14,
+      "startFrame": 3826,
+      "endFrame": 3844,
+      "probability": 0.989
+    },
+    {
+      "word": "the",
+      "start": 128.14,
+      "end": 128.32,
+      "startFrame": 3844,
+      "endFrame": 3850,
+      "probability": 0.999
+    },
+    {
+      "word": "shanny",
+      "start": 128.32,
+      "end": 128.64,
+      "startFrame": 3850,
+      "endFrame": 3859,
+      "probability": 0.549
+    },
+    {
+      "word": "towns",
+      "start": 128.64,
+      "end": 129.12,
+      "startFrame": 3859,
+      "endFrame": 3874,
+      "probability": 0.976
+    },
+    {
+      "word": "pressed",
+      "start": 129.12,
+      "end": 129.78,
+      "startFrame": 3874,
+      "endFrame": 3893,
+      "probability": 0.687
+    },
+    {
+      "word": "against",
+      "start": 129.78,
+      "end": 130.32,
+      "startFrame": 3893,
+      "endFrame": 3910,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 130.32,
+      "end": 130.54,
+      "startFrame": 3910,
+      "endFrame": 3916,
+      "probability": 0.995
+    },
+    {
+      "word": "factory",
+      "start": 130.54,
+      "end": 130.96,
+      "startFrame": 3916,
+      "endFrame": 3929,
+      "probability": 0.993
+    },
+    {
+      "word": "walls.",
+      "start": 130.96,
+      "end": 131.36,
+      "startFrame": 3929,
+      "endFrame": 3941,
+      "probability": 0.997
+    },
+    {
+      "word": "The",
+      "start": 131.86,
+      "end": 132.14,
+      "startFrame": 3956,
+      "endFrame": 3964,
+      "probability": 0.995
+    },
+    {
+      "word": "plant's",
+      "start": 132.14,
+      "end": 132.5,
+      "startFrame": 3964,
+      "endFrame": 3975,
+      "probability": 0.883
+    },
+    {
+      "word": "external",
+      "start": 132.5,
+      "end": 132.96,
+      "startFrame": 3975,
+      "endFrame": 3989,
+      "probability": 0.994
+    },
+    {
+      "word": "warning",
+      "start": 132.96,
+      "end": 133.26,
+      "startFrame": 3989,
+      "endFrame": 3998,
+      "probability": 0.997
+    },
+    {
+      "word": "siren",
+      "start": 133.26,
+      "end": 133.68,
+      "startFrame": 3998,
+      "endFrame": 4010,
+      "probability": 0.971
+    },
+    {
+      "word": "was",
+      "start": 133.68,
+      "end": 133.88,
+      "startFrame": 4010,
+      "endFrame": 4016,
+      "probability": 0.998
+    },
+    {
+      "word": "shut",
+      "start": 133.88,
+      "end": 134.18,
+      "startFrame": 4016,
+      "endFrame": 4025,
+      "probability": 0.994
+    },
+    {
+      "word": "off",
+      "start": 134.18,
+      "end": 134.46,
+      "startFrame": 4025,
+      "endFrame": 4034,
+      "probability": 0.981
+    },
+    {
+      "word": "after",
+      "start": 134.46,
+      "end": 135.02,
+      "startFrame": 4034,
+      "endFrame": 4051,
+      "probability": 0.986
+    },
+    {
+      "word": "just",
+      "start": 135.02,
+      "end": 135.24,
+      "startFrame": 4051,
+      "endFrame": 4057,
+      "probability": 0.998
+    },
+    {
+      "word": "minutes,",
+      "start": 135.24,
+      "end": 135.62,
+      "startFrame": 4057,
+      "endFrame": 4069,
+      "probability": 0.996
+    },
+    {
+      "word": "so",
+      "start": 136.0,
+      "end": 136.2,
+      "startFrame": 4080,
+      "endFrame": 4086,
+      "probability": 0.998
+    },
+    {
+      "word": "it",
+      "start": 136.2,
+      "end": 136.34,
+      "startFrame": 4086,
+      "endFrame": 4090,
+      "probability": 0.996
+    },
+    {
+      "word": "wouldn't",
+      "start": 136.34,
+      "end": 136.6,
+      "startFrame": 4090,
+      "endFrame": 4098,
+      "probability": 0.993
+    },
+    {
+      "word": "alarm",
+      "start": 136.6,
+      "end": 136.98,
+      "startFrame": 4098,
+      "endFrame": 4109,
+      "probability": 0.993
+    },
+    {
+      "word": "a",
+      "start": 136.98,
+      "end": 137.12,
+      "startFrame": 4109,
+      "endFrame": 4114,
+      "probability": 0.735
+    },
+    {
+      "word": "neighborhood.",
+      "start": 137.12,
+      "end": 137.5,
+      "startFrame": 4114,
+      "endFrame": 4125,
+      "probability": 0.974
+    },
+    {
+      "word": "Families",
+      "start": 138.22,
+      "end": 138.66,
+      "startFrame": 4147,
+      "endFrame": 4160,
+      "probability": 0.165
+    },
+    {
+      "word": "woke",
+      "start": 138.66,
+      "end": 138.96,
+      "startFrame": 4160,
+      "endFrame": 4169,
+      "probability": 0.994
+    },
+    {
+      "word": "up",
+      "start": 138.96,
+      "end": 139.22,
+      "startFrame": 4169,
+      "endFrame": 4177,
+      "probability": 0.994
+    },
+    {
+      "word": "coughing",
+      "start": 139.22,
+      "end": 139.74,
+      "startFrame": 4177,
+      "endFrame": 4192,
+      "probability": 0.973
+    },
+    {
+      "word": "blood,",
+      "start": 139.74,
+      "end": 140.32,
+      "startFrame": 4192,
+      "endFrame": 4210,
+      "probability": 0.997
+    },
+    {
+      "word": "blinded",
+      "start": 140.82,
+      "end": 141.18,
+      "startFrame": 4225,
+      "endFrame": 4235,
+      "probability": 0.982
+    },
+    {
+      "word": "as",
+      "start": 141.18,
+      "end": 141.3,
+      "startFrame": 4235,
+      "endFrame": 4239,
+      "probability": 0.973
+    },
+    {
+      "word": "the",
+      "start": 141.3,
+      "end": 141.44,
+      "startFrame": 4239,
+      "endFrame": 4243,
+      "probability": 0.991
+    },
+    {
+      "word": "gas",
+      "start": 141.44,
+      "end": 141.7,
+      "startFrame": 4243,
+      "endFrame": 4251,
+      "probability": 0.981
+    },
+    {
+      "word": "burned",
+      "start": 141.7,
+      "end": 142.28,
+      "startFrame": 4251,
+      "endFrame": 4268,
+      "probability": 0.93
+    },
+    {
+      "word": "the",
+      "start": 142.28,
+      "end": 142.46,
+      "startFrame": 4268,
+      "endFrame": 4274,
+      "probability": 0.841
+    },
+    {
+      "word": "moisture",
+      "start": 142.46,
+      "end": 142.9,
+      "startFrame": 4274,
+      "endFrame": 4287,
+      "probability": 0.992
+    },
+    {
+      "word": "in",
+      "start": 142.9,
+      "end": 143.14,
+      "startFrame": 4287,
+      "endFrame": 4294,
+      "probability": 0.981
+    },
+    {
+      "word": "their",
+      "start": 143.14,
+      "end": 143.26,
+      "startFrame": 4294,
+      "endFrame": 4298,
+      "probability": 0.997
+    },
+    {
+      "word": "eyes",
+      "start": 143.26,
+      "end": 143.62,
+      "startFrame": 4298,
+      "endFrame": 4309,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 143.62,
+      "end": 143.9,
+      "startFrame": 4309,
+      "endFrame": 4317,
+      "probability": 0.972
+    },
+    {
+      "word": "lungs.",
+      "start": 143.9,
+      "end": 144.2,
+      "startFrame": 4317,
+      "endFrame": 4326,
+      "probability": 0.984
+    },
+    {
+      "word": "Thousands",
+      "start": 144.96,
+      "end": 145.42,
+      "startFrame": 4349,
+      "endFrame": 4363,
+      "probability": 0.983
+    },
+    {
+      "word": "flooded",
+      "start": 145.42,
+      "end": 146.02,
+      "startFrame": 4363,
+      "endFrame": 4381,
+      "probability": 0.847
+    },
+    {
+      "word": "hospitals",
+      "start": 146.02,
+      "end": 146.76,
+      "startFrame": 4381,
+      "endFrame": 4403,
+      "probability": 0.989
+    },
+    {
+      "word": "where",
+      "start": 146.76,
+      "end": 147.24,
+      "startFrame": 4403,
+      "endFrame": 4417,
+      "probability": 0.787
+    },
+    {
+      "word": "doctors",
+      "start": 147.24,
+      "end": 147.74,
+      "startFrame": 4417,
+      "endFrame": 4432,
+      "probability": 0.991
+    },
+    {
+      "word": "weren't",
+      "start": 147.74,
+      "end": 148.2,
+      "startFrame": 4432,
+      "endFrame": 4446,
+      "probability": 0.989
+    },
+    {
+      "word": "even",
+      "start": 148.2,
+      "end": 148.5,
+      "startFrame": 4446,
+      "endFrame": 4455,
+      "probability": 0.993
+    },
+    {
+      "word": "told",
+      "start": 148.5,
+      "end": 148.78,
+      "startFrame": 4455,
+      "endFrame": 4463,
+      "probability": 0.998
+    },
+    {
+      "word": "what",
+      "start": 148.78,
+      "end": 149.04,
+      "startFrame": 4463,
+      "endFrame": 4471,
+      "probability": 0.994
+    },
+    {
+      "word": "chemical",
+      "start": 149.04,
+      "end": 149.42,
+      "startFrame": 4471,
+      "endFrame": 4483,
+      "probability": 0.977
+    },
+    {
+      "word": "they",
+      "start": 149.42,
+      "end": 149.66,
+      "startFrame": 4483,
+      "endFrame": 4490,
+      "probability": 0.997
+    },
+    {
+      "word": "were",
+      "start": 149.66,
+      "end": 149.76,
+      "startFrame": 4490,
+      "endFrame": 4493,
+      "probability": 0.999
+    },
+    {
+      "word": "fighting.",
+      "start": 149.76,
+      "end": 150.12,
+      "startFrame": 4493,
+      "endFrame": 4504,
+      "probability": 0.996
+    },
+    {
+      "word": "By",
+      "start": 150.72,
+      "end": 150.82,
+      "startFrame": 4522,
+      "endFrame": 4525,
+      "probability": 0.983
+    },
+    {
+      "word": "sunrise,",
+      "start": 150.82,
+      "end": 151.36,
+      "startFrame": 4525,
+      "endFrame": 4541,
+      "probability": 0.948
+    },
+    {
+      "word": "thousands",
+      "start": 151.96,
+      "end": 152.3,
+      "startFrame": 4559,
+      "endFrame": 4569,
+      "probability": 0.99
+    },
+    {
+      "word": "laid",
+      "start": 152.3,
+      "end": 152.7,
+      "startFrame": 4569,
+      "endFrame": 4581,
+      "probability": 0.683
+    },
+    {
+      "word": "dead",
+      "start": 152.7,
+      "end": 153.14,
+      "startFrame": 4581,
+      "endFrame": 4594,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 153.14,
+      "end": 153.34,
+      "startFrame": 4594,
+      "endFrame": 4600,
+      "probability": 0.985
+    },
+    {
+      "word": "the",
+      "start": 153.34,
+      "end": 153.42,
+      "startFrame": 4600,
+      "endFrame": 4603,
+      "probability": 0.997
+    },
+    {
+      "word": "streets.",
+      "start": 153.42,
+      "end": 153.8,
+      "startFrame": 4603,
+      "endFrame": 4614,
+      "probability": 0.993
+    },
+    {
+      "word": "Official",
+      "start": 154.48,
+      "end": 154.82,
+      "startFrame": 4634,
+      "endFrame": 4645,
+      "probability": 0.722
+    },
+    {
+      "word": "counts",
+      "start": 154.82,
+      "end": 155.18,
+      "startFrame": 4645,
+      "endFrame": 4655,
+      "probability": 0.649
+    },
+    {
+      "word": "started",
+      "start": 155.18,
+      "end": 155.56,
+      "startFrame": 4655,
+      "endFrame": 4667,
+      "probability": 0.984
+    },
+    {
+      "word": "near",
+      "start": 155.56,
+      "end": 155.88,
+      "startFrame": 4667,
+      "endFrame": 4676,
+      "probability": 0.993
+    },
+    {
+      "word": "4",
+      "start": 155.88,
+      "end": 156.54,
+      "startFrame": 4676,
+      "endFrame": 4696,
+      "probability": 0.687
+    },
+    {
+      "word": ",000.",
+      "start": 156.54,
+      "end": 157.04,
+      "startFrame": 4696,
+      "endFrame": 4711,
+      "probability": 0.966
+    },
+    {
+      "word": "Long",
+      "start": 157.64,
+      "end": 157.82,
+      "startFrame": 4729,
+      "endFrame": 4735,
+      "probability": 0.99
+    },
+    {
+      "word": "-term",
+      "start": 157.82,
+      "end": 158.16,
+      "startFrame": 4735,
+      "endFrame": 4745,
+      "probability": 0.856
+    },
+    {
+      "word": "tallies",
+      "start": 158.16,
+      "end": 158.56,
+      "startFrame": 4745,
+      "endFrame": 4757,
+      "probability": 0.804
+    },
+    {
+      "word": "climbed",
+      "start": 158.56,
+      "end": 158.92,
+      "startFrame": 4757,
+      "endFrame": 4768,
+      "probability": 0.983
+    },
+    {
+      "word": "past",
+      "start": 158.92,
+      "end": 159.36,
+      "startFrame": 4768,
+      "endFrame": 4781,
+      "probability": 0.992
+    },
+    {
+      "word": "15",
+      "start": 159.36,
+      "end": 159.88,
+      "startFrame": 4781,
+      "endFrame": 4796,
+      "probability": 0.972
+    },
+    {
+      "word": ",000,",
+      "start": 159.88,
+      "end": 160.54,
+      "startFrame": 4796,
+      "endFrame": 4816,
+      "probability": 0.995
+    },
+    {
+      "word": "with",
+      "start": 160.74,
+      "end": 161.02,
+      "startFrame": 4822,
+      "endFrame": 4831,
+      "probability": 0.996
+    },
+    {
+      "word": "over",
+      "start": 161.02,
+      "end": 161.28,
+      "startFrame": 4831,
+      "endFrame": 4838,
+      "probability": 0.995
+    },
+    {
+      "word": "500",
+      "start": 161.28,
+      "end": 161.82,
+      "startFrame": 4838,
+      "endFrame": 4855,
+      "probability": 0.976
+    },
+    {
+      "word": ",000",
+      "start": 161.82,
+      "end": 162.26,
+      "startFrame": 4855,
+      "endFrame": 4868,
+      "probability": 0.992
+    },
+    {
+      "word": "exposed.",
+      "start": 162.26,
+      "end": 162.6,
+      "startFrame": 4868,
+      "endFrame": 4878,
+      "probability": 0.988
+    },
+    {
+      "word": "Five",
+      "start": 163.54,
+      "end": 163.9,
+      "startFrame": 4906,
+      "endFrame": 4917,
+      "probability": 0.029
+    },
+    {
+      "word": "years",
+      "start": 163.9,
+      "end": 164.16,
+      "startFrame": 4917,
+      "endFrame": 4925,
+      "probability": 0.985
+    },
+    {
+      "word": "later,",
+      "start": 164.16,
+      "end": 164.68,
+      "startFrame": 4925,
+      "endFrame": 4940,
+      "probability": 0.986
+    },
+    {
+      "word": "Union",
+      "start": 165.24,
+      "end": 165.46,
+      "startFrame": 4957,
+      "endFrame": 4964,
+      "probability": 0.82
+    },
+    {
+      "word": "Carbide",
+      "start": 165.46,
+      "end": 166.08,
+      "startFrame": 4964,
+      "endFrame": 4982,
+      "probability": 0.761
+    },
+    {
+      "word": "settled",
+      "start": 166.08,
+      "end": 166.44,
+      "startFrame": 4982,
+      "endFrame": 4993,
+      "probability": 0.98
+    },
+    {
+      "word": "for",
+      "start": 166.44,
+      "end": 166.68,
+      "startFrame": 4993,
+      "endFrame": 5000,
+      "probability": 0.993
+    },
+    {
+      "word": "$470",
+      "start": 166.68,
+      "end": 167.68,
+      "startFrame": 5000,
+      "endFrame": 5030,
+      "probability": 0.966
+    },
+    {
+      "word": "million.",
+      "start": 167.68,
+      "end": 168.0,
+      "startFrame": 5030,
+      "endFrame": 5040,
+      "probability": 0.966
+    },
+    {
+      "word": "Twenty",
+      "start": 168.76,
+      "end": 169.28,
+      "startFrame": 5063,
+      "endFrame": 5078,
+      "probability": 0.346
+    },
+    {
+      "word": "-six",
+      "start": 169.28,
+      "end": 169.56,
+      "startFrame": 5078,
+      "endFrame": 5087,
+      "probability": 0.906
+    },
+    {
+      "word": "years",
+      "start": 169.56,
+      "end": 169.78,
+      "startFrame": 5087,
+      "endFrame": 5093,
+      "probability": 0.998
+    },
+    {
+      "word": "later,",
+      "start": 169.78,
+      "end": 170.22,
+      "startFrame": 5093,
+      "endFrame": 5107,
+      "probability": 0.998
+    },
+    {
+      "word": "seven",
+      "start": 170.62,
+      "end": 170.82,
+      "startFrame": 5119,
+      "endFrame": 5125,
+      "probability": 0.707
+    },
+    {
+      "word": "former",
+      "start": 170.82,
+      "end": 171.24,
+      "startFrame": 5125,
+      "endFrame": 5137,
+      "probability": 0.995
+    },
+    {
+      "word": "executives",
+      "start": 171.24,
+      "end": 171.72,
+      "startFrame": 5137,
+      "endFrame": 5152,
+      "probability": 0.985
+    },
+    {
+      "word": "received",
+      "start": 171.72,
+      "end": 172.28,
+      "startFrame": 5152,
+      "endFrame": 5168,
+      "probability": 0.983
+    },
+    {
+      "word": "two",
+      "start": 172.28,
+      "end": 172.88,
+      "startFrame": 5168,
+      "endFrame": 5186,
+      "probability": 0.985
+    },
+    {
+      "word": "-year",
+      "start": 172.88,
+      "end": 173.08,
+      "startFrame": 5186,
+      "endFrame": 5192,
+      "probability": 0.885
+    },
+    {
+      "word": "senses,",
+      "start": 173.08,
+      "end": 173.6,
+      "startFrame": 5192,
+      "endFrame": 5208,
+      "probability": 0.247
+    },
+    {
+      "word": "roughly",
+      "start": 174.26,
+      "end": 174.54,
+      "startFrame": 5228,
+      "endFrame": 5236,
+      "probability": 0.998
+    },
+    {
+      "word": "one",
+      "start": 174.54,
+      "end": 174.92,
+      "startFrame": 5236,
+      "endFrame": 5248,
+      "probability": 0.948
+    },
+    {
+      "word": "hour",
+      "start": 174.92,
+      "end": 175.26,
+      "startFrame": 5248,
+      "endFrame": 5258,
+      "probability": 0.937
+    },
+    {
+      "word": "behind",
+      "start": 175.26,
+      "end": 175.62,
+      "startFrame": 5258,
+      "endFrame": 5269,
+      "probability": 0.997
+    },
+    {
+      "word": "bars",
+      "start": 175.62,
+      "end": 176.02,
+      "startFrame": 5269,
+      "endFrame": 5281,
+      "probability": 0.997
+    },
+    {
+      "word": "for",
+      "start": 176.02,
+      "end": 176.56,
+      "startFrame": 5281,
+      "endFrame": 5297,
+      "probability": 0.855
+    },
+    {
+      "word": "every",
+      "start": 176.56,
+      "end": 177.02,
+      "startFrame": 5297,
+      "endFrame": 5311,
+      "probability": 0.978
+    },
+    {
+      "word": "life",
+      "start": 177.02,
+      "end": 177.32,
+      "startFrame": 5311,
+      "endFrame": 5320,
+      "probability": 0.974
+    },
+    {
+      "word": "lost.",
+      "start": 177.32,
+      "end": 177.84,
+      "startFrame": 5320,
+      "endFrame": 5335,
+      "probability": 0.877
+    },
+    {
+      "word": "For",
+      "start": 178.36,
+      "end": 178.58,
+      "startFrame": 5351,
+      "endFrame": 5357,
+      "probability": 0.989
+    },
+    {
+      "word": "decades",
+      "start": 178.58,
+      "end": 179.0,
+      "startFrame": 5357,
+      "endFrame": 5370,
+      "probability": 0.998
+    },
+    {
+      "word": "on,",
+      "start": 179.0,
+      "end": 179.48,
+      "startFrame": 5370,
+      "endFrame": 5384,
+      "probability": 0.946
+    },
+    {
+      "word": "the",
+      "start": 179.96,
+      "end": 180.02,
+      "startFrame": 5399,
+      "endFrame": 5401,
+      "probability": 0.984
+    },
+    {
+      "word": "rusted",
+      "start": 180.02,
+      "end": 180.34,
+      "startFrame": 5401,
+      "endFrame": 5410,
+      "probability": 0.861
+    },
+    {
+      "word": "factory",
+      "start": 180.34,
+      "end": 180.92,
+      "startFrame": 5410,
+      "endFrame": 5428,
+      "probability": 0.993
+    },
+    {
+      "word": "still",
+      "start": 180.92,
+      "end": 181.58,
+      "startFrame": 5428,
+      "endFrame": 5447,
+      "probability": 0.988
+    },
+    {
+      "word": "stands",
+      "start": 181.58,
+      "end": 182.1,
+      "startFrame": 5447,
+      "endFrame": 5463,
+      "probability": 0.997
+    },
+    {
+      "word": "in",
+      "start": 182.1,
+      "end": 182.24,
+      "startFrame": 5463,
+      "endFrame": 5467,
+      "probability": 0.905
+    },
+    {
+      "word": "Bo",
+      "start": 182.24,
+      "end": 182.44,
+      "startFrame": 5467,
+      "endFrame": 5473,
+      "probability": 0.319
+    },
+    {
+      "word": "-Paul,",
+      "start": 182.44,
+      "end": 182.68,
+      "startFrame": 5473,
+      "endFrame": 5480,
+      "probability": 0.464
+    },
+    {
+      "word": "proof",
+      "start": 183.22,
+      "end": 183.5,
+      "startFrame": 5497,
+      "endFrame": 5505,
+      "probability": 0.971
+    },
+    {
+      "word": "that",
+      "start": 183.5,
+      "end": 183.7,
+      "startFrame": 5505,
+      "endFrame": 5511,
+      "probability": 0.995
+    },
+    {
+      "word": "the",
+      "start": 183.7,
+      "end": 183.84,
+      "startFrame": 5511,
+      "endFrame": 5515,
+      "probability": 0.992
+    },
+    {
+      "word": "deadliest",
+      "start": 183.84,
+      "end": 184.44,
+      "startFrame": 5515,
+      "endFrame": 5533,
+      "probability": 0.987
+    },
+    {
+      "word": "disasters",
+      "start": 184.44,
+      "end": 185.02,
+      "startFrame": 5533,
+      "endFrame": 5551,
+      "probability": 0.989
+    },
+    {
+      "word": "don't",
+      "start": 185.02,
+      "end": 185.54,
+      "startFrame": 5551,
+      "endFrame": 5566,
+      "probability": 0.995
+    },
+    {
+      "word": "happen",
+      "start": 185.54,
+      "end": 185.9,
+      "startFrame": 5566,
+      "endFrame": 5577,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 185.9,
+      "end": 186.02,
+      "startFrame": 5577,
+      "endFrame": 5581,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 186.02,
+      "end": 186.1,
+      "startFrame": 5581,
+      "endFrame": 5583,
+      "probability": 0.998
+    },
+    {
+      "word": "second.",
+      "start": 186.1,
+      "end": 186.42,
+      "startFrame": 5583,
+      "endFrame": 5593,
+      "probability": 0.997
+    },
+    {
+      "word": "They're",
+      "start": 186.96,
+      "end": 187.14,
+      "startFrame": 5609,
+      "endFrame": 5614,
+      "probability": 0.827
+    },
+    {
+      "word": "built",
+      "start": 187.14,
+      "end": 187.5,
+      "startFrame": 5614,
+      "endFrame": 5625,
+      "probability": 0.973
+    },
+    {
+      "word": "one",
+      "start": 187.5,
+      "end": 188.12,
+      "startFrame": 5625,
+      "endFrame": 5644,
+      "probability": 0.718
+    },
+    {
+      "word": "cut",
+      "start": 188.12,
+      "end": 188.38,
+      "startFrame": 5644,
+      "endFrame": 5651,
+      "probability": 0.677
+    },
+    {
+      "word": "corner",
+      "start": 188.38,
+      "end": 188.7,
+      "startFrame": 5651,
+      "endFrame": 5661,
+      "probability": 0.948
+    },
+    {
+      "word": "at",
+      "start": 188.7,
+      "end": 188.82,
+      "startFrame": 5661,
+      "endFrame": 5665,
+      "probability": 0.747
+    },
+    {
+      "word": "a",
+      "start": 188.82,
+      "end": 188.86,
+      "startFrame": 5665,
+      "endFrame": 5666,
+      "probability": 0.996
+    },
+    {
+      "word": "time.",
+      "start": 188.86,
+      "end": 189.14,
+      "startFrame": 5666,
+      "endFrame": 5674,
+      "probability": 1.0
+    }
+  ]
+}
