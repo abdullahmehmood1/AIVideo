@@ -50,7 +50,7 @@ export const Scene1Hook: React.FC = () => {
 
   return (
     <AbsoluteFill>
-      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 120 }}>
+      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 120 }} gl={{ preserveDrawingBuffer: true, antialias: true }}>
         <StudioLighting keyIntensity={3.2} rimColor={isSilenced ? '#DC2626' : '#F59E0B'} rimIntensity={2.8} fogDensity={0.025} />
         <CameraRig position={camPos} lookAt={[0, lerp(0.8, -0.8, whipT), 0]} />
 

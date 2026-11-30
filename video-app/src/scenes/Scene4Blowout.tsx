@@ -40,7 +40,7 @@ export const Scene4Blowout: React.FC = () => {
 
   return (
     <AbsoluteFill>
-      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 120 }}>
+      <ThreeCanvas width={width} height={height} camera={{ fov: 44, near: 0.1, far: 120 }} gl={{ preserveDrawingBuffer: true, antialias: true }}>
         <StudioLighting keyIntensity={2.6} rimColor="#F59E0B" rimIntensity={2.2} fogDensity={0.025} />
         <CameraRig position={camPos} lookAt={[0, 0.1, 0]} />
 

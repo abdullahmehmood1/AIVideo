@@ -39,7 +39,6 @@ export const CinemaLayer: React.FC<CinemaLayerProps> = ({ children, shakeTrigger
   const frame = useCurrentFrame();
   const shake = useTraumaShake(shakeTriggers);
   const gridOffset = (frame * 0.4) % 80;
-  const grainSeed = frame % 24;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#0A0D12', overflow: 'hidden' }}>
@@ -64,17 +63,7 @@ export const CinemaLayer: React.FC<CinemaLayerProps> = ({ children, shakeTrigger
         {children}
       </AbsoluteFill>
 
-      {/* Subtle 35mm film grain overlay */}
-      <AbsoluteFill style={{ pointerEvents: 'none', opacity: 0.06, mixBlendMode: 'overlay' }}>
-        <svg width="100%" height="100%">
-          <filter id="film-grain">
-            <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" seed={grainSeed} stitchTiles="stitch" />
-          </filter>
-          <rect width="100%" height="100%" filter="url(#film-grain)" />
-        </svg>
-      </AbsoluteFill>
-
-      {/* Cinema radial vignette */}
+      {/* Cinema radial vignette (zero per-frame SVG filter recompilation) */}
       <AbsoluteFill
         style={{
           pointerEvents: 'none',

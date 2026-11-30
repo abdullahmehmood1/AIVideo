@@ -44,7 +44,7 @@ export const Scene2TankCrack: React.FC = () => {
 
   return (
     <AbsoluteFill>
-      <ThreeCanvas width={width} height={height} camera={{ fov: 42, near: 0.1, far: 120 }}>
+      <ThreeCanvas width={width} height={height} camera={{ fov: 42, near: 0.1, far: 120 }} gl={{ preserveDrawingBuffer: true, antialias: true }}>
         <StudioLighting keyIntensity={3.2} rimColor={isWaterIn ? '#DC2626' : '#F59E0B'} rimIntensity={2.8} fogDensity={0.02} />
         <CameraRig position={camPos} lookAt={[0, isCrackShot ? -0.3 : 0.1, 0]} />
 
@@ -56,15 +56,15 @@ export const Scene2TankCrack: React.FC = () => {
               <meshStandardMaterial map={concreteTex} roughness={0.9} metalness={0.08} />
             </mesh>
 
-            {/* HDRI-lit Cutaway Steel Tank E-610 */}
+            {/* Cutaway Steel Tank E-610 */}
             <mesh rotation={[0, 0, Math.PI / 2]}>
               <cylinderGeometry args={[1.4, 1.4, 4.4, 40, 1, true, Math.PI * 0.35, Math.PI * 1.3]} />
-              <meshStandardMaterial map={steelTex} color="#3B4656" metalness={0.82} roughness={0.28} side={THREE.DoubleSide} />
+              <meshStandardMaterial map={steelTex} color="#475569" metalness={0.55} roughness={0.35} side={THREE.DoubleSide} />
             </mesh>
             {[-2.2, 2.2].map((x, i) => (
               <mesh key={i} position={[x, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
                 <cylinderGeometry args={[1.4, 1.4, 0.12, 32]} />
-                <meshStandardMaterial color="#3B4656" metalness={0.85} roughness={0.25} />
+                <meshStandardMaterial color="#475569" metalness={0.55} roughness={0.35} />
               </mesh>
             ))}
 
